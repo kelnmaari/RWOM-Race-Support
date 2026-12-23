@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>Включить RWoM: Race Support</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} ксенотипов • {1} рас • {2} актив. • FantasyCE: {3}</TM_RS_Summary>
+  <TM_RS_FceActive>Подключён (ВКЛ)</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>Найден (магия ВЫКЛ)</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>Не загружен</TM_RS_FceMissing>
+  <TM_RS_FilterAll>Все</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>Ксено</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>Расы</TM_RS_FilterRace>
+  <TM_RS_FilterMod>Вкл</TM_RS_FilterMod>
+  <TM_RS_TabOverview>Обзор</TM_RS_TabOverview>
+  <TM_RS_TabClasses>Классы</TM_RS_TabClasses>
+  <TM_RS_TabStats>Магия/Сила</TM_RS_TabStats>
+  <TM_RS_TabPawn>Статы</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>Рандом</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>Выберите расу или ксенотип в списке слева.</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>Включить индивидуальный профиль</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>Текущий пресет: {0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>Активен профиль FantasyCE 5.6.7 — Режим: {0} • {1} аффинити ({2} легенд.) • Совместимость: {3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>Авто-пресет</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>Рандомизировать</TM_RS_RandomizeThis>
+  <TM_RS_Copy>Копировать</TM_RS_Copy>
+  <TM_RS_Paste>Вставить</TM_RS_Paste>
+  <TM_RS_ResetProfile>Сбросить</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>Применить пресет архетипа:</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>Эльф / Фейри / Маг</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>Дворф / Голем</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>Орк / Берсерк</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>Вампир / Нежить</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>Дракон / Рептилия</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>Зверолюд / Ловкий</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>Андроид / Синт</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>Слайм / Био / Насек.</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>Ангел / Небожитель</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>Демон / Инфернал</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>Сбалансированный</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>Шанс появления мага</TM_RS_MageChance>
+  <TM_RS_FighterChance>Шанс появления воина (Might)</TM_RS_FighterChance>
+  <TM_RS_SupportChance>Шанс доп. черты поддержки</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>Веса по классам:</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>Сбросить веса</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>Модификаторы магии (бонусы и штрафы)</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>Модификаторы силы / Might (бонусы и штрафы)</TM_RS_MightHeader>
+  <TM_RS_MaxMP>Макс. мана</TM_RS_MaxMP>
+  <TM_RS_MpRegen>Реген. маны</TM_RS_MpRegen>
+  <TM_RS_MpCost>Цена маны (ниже = лучше)</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>Сила магии / заклинаний</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>КД магии (ниже = лучше)</TM_RS_MagicCD>
+  <TM_RS_MagicXP>Опыт магии</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>Сопротивление магии</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>Макс. выносливость</TM_RS_MaxSP>
+  <TM_RS_SpRegen>Реген. выносливости</TM_RS_SpRegen>
+  <TM_RS_SpCost>Цена выносл. (ниже = лучше)</TM_RS_SpCost>
+  <TM_RS_MightPwr>Сила способностей (Might)</TM_RS_MightPwr>
+  <TM_RS_MightCD>КД воина (ниже = лучше)</TM_RS_MightCD>
+  <TM_RS_MightXP>Опыт воина</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>Применяются на лету без мусора в сейвах и отображаются в подсказках статов. Пси-чувствительность дополнительно влияет на силу магии/Might в RWoM.</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>Пси-чувствительность</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>Скорость передвижения</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>Урон в ближнем бою</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>КД стрельбы (ниже = лучше)</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>Входящий урон (ниже = прочнее)</TM_RS_IncomingDmg>
+  <TM_RS_Learning>Скорость обучения</TM_RS_Learning>
+  <TM_RS_MentalBreak>Порог срыва (ниже = стабильнее)</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>Общая скорость работы</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>Сочетание расы и ксенотипа: {0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>Совместимость с пресетами фракций RWoM: {0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>Совместимость с FantasyCE 5.6.7: {0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>Пропускать уникальные ксенотипы игрока</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>Применять общие статы пешки RimWorld</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>Показывать вклад Race Support в подсказках статов</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>Подробный лог в Player.log</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>Детерминированный рандомайзер</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>Сид</TM_RS_Seed>
+  <TM_RS_NewSeed>Новый сид</TM_RS_NewSeed>
+  <TM_RS_Variance>Размах / разброс</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>Разрешить штрафы (негативные бонусы)</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>Рандомизировать веса по классам</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>Рандомизировать общие статы</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>Учитывать архетип при рандомизации</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>Рандомизировать ВСЕ расы</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>Авто-пресеты для ВСЕХ рас</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>Рандомизировано {0} рас/ксенотипов (сид {1}).</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>Применены пресеты архетипов к {0} расам/ксенотипам.</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>Пересканировать</TM_RS_Rescan>
+  <TM_RS_ResetAll>Сбросить ВСЕ</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>Показывать видимый Hediff расового бонуса на пешках</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>Автоматически рандомизировать бонусы при каждой Новой игре</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>Сохранять ручные включённые шаблоны при Новой игре</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>Использовать фиксированный сид вместо случайного при Новой игре</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>Разово сгенерировать при добавлении в старый сейв (выкл. по умолчанию)</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>Перебросить бонусы для ЭТОГО сейва сейчас (текущий сид: {0})</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>Сгенерированы расовые бонусы для текущей колонии (сид {0}).</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>Сид колонии: #{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>Шанс получения классов</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>Любимые классы: {0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>Редкие/запрещённые классы: {0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>Активен профиль FantasyCE 5.6.7 ({0}, учтено аффинити: {1})</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>Совместимость и правила колонии</TM_RS_CompatHeader>
+</LanguageData>

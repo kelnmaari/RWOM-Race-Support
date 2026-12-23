@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>TM_RS_RacialBonus</defName>
+    <label>racial affinity</label>
+    <description>Innate RWoM racial and xenotype modifiers active for this colony. Exact values are determined when a new game starts and remain fixed across saves and loads unless manually changed in Mod Settings.</description>
+    <hediffClass>TorannMagic.RaceSupport.Hediff_RacialBonus</hediffClass>
+    <defaultLabelColor>(0.55, 0.85, 1.0)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <makesAlert>false</makesAlert>
+    <tendable>false</tendable>
+    <makesSickThought>false</makesSickThought>
+    <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+    <allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+    <initialSeverity>1.0</initialSeverity>
+    <minSeverity>0.01</minSeverity>
+    <maxSeverity>1.0</maxSeverity>
+  </HediffDef>
+</Defs>

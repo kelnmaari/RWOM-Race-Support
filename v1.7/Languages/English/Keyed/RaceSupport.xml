@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>Enable RWoM: Race Support</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} xenotypes • {1} races • {2} active • FantasyCE: {3}</TM_RS_Summary>
+  <TM_RS_FceActive>Connected (ON)</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>Detected (Magic OFF)</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>Not loaded</TM_RS_FceMissing>
+  <TM_RS_FilterAll>All</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>Xeno</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>Race</TM_RS_FilterRace>
+  <TM_RS_FilterMod>On</TM_RS_FilterMod>
+  <TM_RS_TabOverview>Overview</TM_RS_TabOverview>
+  <TM_RS_TabClasses>Classes</TM_RS_TabClasses>
+  <TM_RS_TabStats>Magic/Might</TM_RS_TabStats>
+  <TM_RS_TabPawn>Stats</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>Global</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>Select a race or xenotype on the left.</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>Enable custom profile for this race / xenotype</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>Current preset: {0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>FantasyCE 5.6.7 profile active — Mode: {0} • {1} affinities ({2} legendary) • Compat: {3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>Auto-Preset</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>Randomize This</TM_RS_RandomizeThis>
+  <TM_RS_Copy>Copy</TM_RS_Copy>
+  <TM_RS_Paste>Paste</TM_RS_Paste>
+  <TM_RS_ResetProfile>Reset Profile</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>Apply Archetype Preset:</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>Elf / Fey / Arcane</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>Dwarf / Golem</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>Orc / Brute</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>Vampire / Undead</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>Dragon / Reptile</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>Beastkin / Nimble</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>Android / Synth</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>Slime / Bio / Insect</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>Angel / Celestial</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>Demon / Infernal</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>Balanced</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>Mage spawn chance</TM_RS_MageChance>
+  <TM_RS_FighterChance>Might spawn chance</TM_RS_FighterChance>
+  <TM_RS_SupportChance>Support trait chance</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>Per-class weights:</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>Reset Weights</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>Magic Modifiers (bonuses &amp; penalties)</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>Might Modifiers (bonuses &amp; penalties)</TM_RS_MightHeader>
+  <TM_RS_MaxMP>Max Mana</TM_RS_MaxMP>
+  <TM_RS_MpRegen>Mana Regen Rate</TM_RS_MpRegen>
+  <TM_RS_MpCost>Mana Cost (lower = better)</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>Spell / Magic Power</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>Magic Cooldown (lower = better)</TM_RS_MagicCD>
+  <TM_RS_MagicXP>Magic XP Gain</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>Arcane Resistance</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>Max Stamina</TM_RS_MaxSP>
+  <TM_RS_SpRegen>Stamina Regen Rate</TM_RS_SpRegen>
+  <TM_RS_SpCost>Stamina Cost (lower = better)</TM_RS_SpCost>
+  <TM_RS_MightPwr>Might Power</TM_RS_MightPwr>
+  <TM_RS_MightCD>Might Cooldown (lower = better)</TM_RS_MightCD>
+  <TM_RS_MightXP>Might XP Gain</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>Applied live with zero save bloat and shown in the stat breakdown tooltip. Note: Psychic Sensitivity also naturally scales RWoM spell/might power.</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>Psychic Sensitivity</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>Move Speed</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>Melee Damage Factor</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>Ranged Cooldown (lower = better)</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>Incoming Damage (lower = tougher)</TM_RS_IncomingDmg>
+  <TM_RS_Learning>Global Learning Factor</TM_RS_Learning>
+  <TM_RS_MentalBreak>Mental Break Threshold (lower = calmer)</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>Global Work Speed</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>Race + Xenotype stacking: {0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>RWoM Faction presets compat: {0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>FantasyCE 5.6.7 compat: {0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>Skip xenotype overrides for player-created unique xenotypes</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>Apply general RimWorld pawn stat modifiers</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>Show Race Support lines in stat breakdown tooltips</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>Verbose debug logging</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>Deterministic Randomizer</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>Seed</TM_RS_Seed>
+  <TM_RS_NewSeed>New Seed</TM_RS_NewSeed>
+  <TM_RS_Variance>Swing / Variance</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>Allow negative penalties</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>Randomize per-class weights</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>Randomize general pawn stats</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>Bias randomizer by detected archetype</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>Randomize ALL Loaded</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>Auto-Preset ALL Loaded</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>Randomized {0} races/xenotypes (seed {1}).</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>Applied smart archetype presets to {0} races/xenotypes.</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>Re-scan Races &amp; Xenos</TM_RS_Rescan>
+  <TM_RS_ResetAll>Reset ALL Profiles</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>Show visible Racial Affinity Hediff on pawns</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>Randomize racial bonuses automatically on each New Game</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>Keep manually enabled template profiles on New Game</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>Use the fixed seed below for New Game instead of a fresh random seed</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>Roll once if added mid-save (default OFF — never rerolls saved worlds)</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>Roll / Reroll This Save Now (current seed: {0})</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>Rolled new colony racial bonuses (seed {0}).</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>Colony World Seed: #{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>Class Spawn Affinity</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>Favored classes: {0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>Reduced/banned classes: {0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>FantasyCE 5.6.7 active ({0}, {1} affinities respected)</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>Compatibility &amp; Colony Rules</TM_RS_CompatHeader>
+</LanguageData>
