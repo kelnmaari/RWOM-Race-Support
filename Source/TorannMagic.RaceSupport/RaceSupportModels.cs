@@ -331,9 +331,52 @@ namespace TorannMagic.RaceSupport
             return w;
         }
 
+        private static bool pawnStatsResolved;
+        private static StatDef sPsychicSensitivity;
+        private static StatDef sMoveSpeed;
+        private static StatDef sMeleeDamageFactor;
+        private static StatDef sRangedCooldown;
+        private static StatDef sIncomingDamageFactor;
+        private static StatDef sGlobalLearningFactor;
+        private static StatDef sMentalBreakThreshold;
+        private static StatDef sWorkSpeedGlobal;
+
+        private static void EnsurePawnStatDefs()
+        {
+            if (pawnStatsResolved) return;
+            pawnStatsResolved = true;
+            sPsychicSensitivity = DefDatabase<StatDef>.GetNamedSilentFail("PsychicSensitivity");
+            sMoveSpeed = DefDatabase<StatDef>.GetNamedSilentFail("MoveSpeed");
+            sMeleeDamageFactor = DefDatabase<StatDef>.GetNamedSilentFail("MeleeDamageFactor");
+            sRangedCooldown = DefDatabase<StatDef>.GetNamedSilentFail("RangedWeapon_Cooldown");
+            sIncomingDamageFactor = DefDatabase<StatDef>.GetNamedSilentFail("IncomingDamageFactor");
+            sGlobalLearningFactor = DefDatabase<StatDef>.GetNamedSilentFail("GlobalLearningFactor");
+            sMentalBreakThreshold = DefDatabase<StatDef>.GetNamedSilentFail("MentalBreakThreshold");
+            sWorkSpeedGlobal = DefDatabase<StatDef>.GetNamedSilentFail("WorkSpeedGlobal");
+        }
+
+        public bool HasAnyPawnStatChange =>
+            !RaceProfile.IsNeutral(psychicSensitivity) || !RaceProfile.IsNeutral(moveSpeed) ||
+            !RaceProfile.IsNeutral(meleeDamageFactor) || !RaceProfile.IsNeutral(rangedCooldown) ||
+            !RaceProfile.IsNeutral(incomingDamageFactor) || !RaceProfile.IsNeutral(globalLearningFactor) ||
+            !RaceProfile.IsNeutral(mentalBreakThreshold) || !RaceProfile.IsNeutral(workSpeedGlobal);
+
         public float GetPawnStatFactor(StatDef stat)
         {
-            if (!Active || stat == null) return 1f;
+            if (!Active || stat == null || !HasAnyPawnStatChange) return 1f;
+            EnsurePawnStatDefs();
+            if (sPsychicSensitivity != null)
+            {
+                if (ReferenceEquals(stat, sPsychicSensitivity)) return psychicSensitivity;
+                if (ReferenceEquals(stat, sMoveSpeed)) return moveSpeed;
+                if (ReferenceEquals(stat, sMeleeDamageFactor)) return meleeDamageFactor;
+                if (ReferenceEquals(stat, sRangedCooldown)) return rangedCooldown;
+                if (ReferenceEquals(stat, sIncomingDamageFactor)) return incomingDamageFactor;
+                if (ReferenceEquals(stat, sGlobalLearningFactor)) return globalLearningFactor;
+                if (ReferenceEquals(stat, sMentalBreakThreshold)) return mentalBreakThreshold;
+                if (ReferenceEquals(stat, sWorkSpeedGlobal)) return workSpeedGlobal;
+                return 1f;
+            }
             return stat.defName switch
             {
                 "PsychicSensitivity" => psychicSensitivity,

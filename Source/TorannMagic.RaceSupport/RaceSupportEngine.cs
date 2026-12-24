@@ -30,9 +30,27 @@ namespace TorannMagic.RaceSupport
 
     public static class RaceSupportEngine
     {
+        private sealed class CachedResolution
+        {
+            public int Version;
+            public object WorldRef;
+            public ThingDef PawnDef;
+            public XenotypeDef XenoDef;
+            public bool IsForcedCustom;
+            public bool BiotechActive;
+            public EffectiveModifiers Modifiers;
+        }
+
+        private static int cacheVersion = 1;
+        private static readonly ConditionalWeakTable<Pawn, CachedResolution> resolutionCache = new ConditionalWeakTable<Pawn, CachedResolution>();
         private static readonly ConditionalWeakTable<Pawn, GenerationContext> genContexts = new ConditionalWeakTable<Pawn, GenerationContext>();
         private static readonly ConditionalWeakTable<CompAbilityUserMagic, AppliedMagicState> appliedMagic = new ConditionalWeakTable<CompAbilityUserMagic, AppliedMagicState>();
         private static readonly ConditionalWeakTable<CompAbilityUserMight, AppliedMightState> appliedMight = new ConditionalWeakTable<CompAbilityUserMight, AppliedMightState>();
+
+        public static void InvalidateCache()
+        {
+            cacheVersion++;
+        }
 
         private static readonly FieldInfo LastBaseMaxMPField = AccessTools.Field(typeof(CompAbilityUserMagic), "lastResolvedBaseMaxMP");
         private static readonly FieldInfo LastBaseMpRegenField = AccessTools.Field(typeof(CompAbilityUserMagic), "lastResolvedBaseMpRegen");
@@ -52,11 +70,14 @@ namespace TorannMagic.RaceSupport
                 Xenotype = xenotype,
                 IsForcedCustomXenotype = isForcedCustom
             });
+            resolutionCache.Remove(pawn);
         }
 
         public static void ClearGenerationContext(Pawn pawn)
         {
-            if (pawn != null) genContexts.Remove(pawn);
+            if (pawn == null) return;
+            genContexts.Remove(pawn);
+            resolutionCache.Remove(pawn);
         }
 
         public static bool TryGetXenotypeForPawn(Pawn pawn, out XenotypeDef xenotype, out bool isForcedCustom)
@@ -107,6 +128,59 @@ namespace TorannMagic.RaceSupport
             if (pawn.RaceProps?.Humanlike != true)
                 return null;
 
+            // Hot path (StatWorker.GetValueUnfinalized, tooltips, hediff comps): zero-alloc O(1) cache lookup.
+            if (!forGeneration)
+            {
+                bool biotech = ModsConfig.BiotechActive;
+                object curWorld = Find.World;
+                XenotypeDef liveXeno = null;
+                bool liveForced = false;
+                if (biotech)
+                {
+                    if (genContexts.TryGetValue(pawn, out var gctx))
+                    {
+                        liveXeno = gctx.Xenotype;
+                        liveForced = gctx.IsForcedCustomXenotype;
+                    }
+                    else if (pawn.genes != null)
+                    {
+                        liveForced = pawn.genes.UniqueXenotype;
+                        liveXeno = pawn.genes.Xenotype;
+                    }
+                }
+
+                if (resolutionCache.TryGetValue(pawn, out var cached)
+                    && cached.Version == cacheVersion
+                    && ReferenceEquals(cached.WorldRef, curWorld)
+                    && ReferenceEquals(cached.PawnDef, pawn.def)
+                    && cached.BiotechActive == biotech
+                    && ReferenceEquals(cached.XenoDef, liveXeno)
+                    && cached.IsForcedCustom == liveForced)
+                {
+                    return cached.Modifiers;
+                }
+
+                var computed = ComputeForPawn(pawn, settings);
+                if (cached == null)
+                {
+                    cached = new CachedResolution();
+                    resolutionCache.Add(pawn, cached);
+                }
+                cached.Version = cacheVersion;
+                cached.WorldRef = curWorld;
+                cached.PawnDef = pawn.def;
+                cached.BiotechActive = biotech;
+                cached.XenoDef = liveXeno;
+                cached.IsForcedCustom = liveForced;
+                cached.Modifiers = computed;
+                return computed;
+            }
+
+            return ComputeForPawn(pawn, settings);
+        }
+
+        private static EffectiveModifiers ComputeForPawn(Pawn pawn, RaceSupportSettings settings)
+        {
             string raceKey = RaceProfile.BuildRaceKey(pawn.def.defName);
             RaceProfile raceProfile = GetActiveProfile(raceKey, out bool raceFromWorld);
 
@@ -369,6 +443,7 @@ namespace TorannMagic.RaceSupport
 
         public static void ForceRefreshActivePawns()
         {
+            InvalidateCache();
             if (Current.ProgramState != ProgramState.Playing || Find.Maps == null) return;
             try
             {
