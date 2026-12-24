@@ -1,58 +1,65 @@
-# RWoM: Race Support (RimWorld 1.7)
+**English** | [Русский](./README.ru.md)
 
-![RWoM: Race Support Preview](About/Preview.png)
+# RWoM: Xenotype & Race Support (RimWorld 1.7)
 
-Universal runtime **Race & Xenotype integration** for **[A RimWorld of Magic: Aetheric](https://steamcommunity.com/sharedfiles/filedetails/?id=3823345404)** on **RimWorld 1.7**.
+[![RimWorld 1.7](https://img.shields.io/badge/RimWorld-1.7-blue.svg)](https://rimworldgame.com/)
+[![License: BSD 3-Clause](https://img.shields.io/badge/License-BSD%203--Clause-green.svg)](./LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2.svg)](https://discord.gg/H2KPpBn4w6)
+[![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-3861877811-1b2838.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861877811)
 
-Automatically detects every loaded humanlike **Race** (Humanoid Alien Races & custom race frameworks) and **Biotech Xenotype** at startup — with **zero hard dependencies** on HAR, Biotech, or FantasyCE.
+![RWoM: Xenotype & Race Support Preview](About/Preview.png)
 
----
-
-## ✨ Key Features
-
-- **Automatic Runtime Detection:** Discovers every `XenotypeDef` (Biotech, Vanilla Races Expanded, Big & Small, Det's Xenotypes, EBSG, Alpha Genes, Aetheric Crystalloid, custom xenotypes) and humanlike `ThingDef` race (NewRatkinPlus, Milira, Kiiro, Wolfein, Cinders, Dragonian, Rabbie, Yuran, Maru, Kurin, Kijin, Mincho, Paniel, Androids, and any other mod).
-- **Class Spawn Chances & Per-Class Weights:** Scale Mage, Might, and Support trait spawn rates (`0.0x–5.0x`) and set individual weights (`0.0x–5.0x`, `0.0x` bans) for every stock and custom class.
-- **Bonuses & Negative Penalties:**
-  - **7 Magic Stats:** Max Mana, Mana Regen, Mana Cost, Spell Power, Cooldown, XP Gain, Arcane Resistance.
-  - **6 Might Stats:** Max Stamina, Stamina Regen, Stamina Cost, Might Power, Cooldown, XP Gain.
-  - **8 RimWorld Pawn Stats:** Psychic Sensitivity, Move Speed, Melee Damage Factor, Ranged Cooldown, Incoming Damage Factor, Global Learning Factor, Mental Break Threshold, Global Work Speed — applied live with inspect-pane tooltips and zero save bloat.
-- **Visible Racial Affinity Hediff (`TM_RS_RacialBonus`):** Shown on every eligible pawn's Health tab (non-bad, non-curable, non-tendable) with a color-coded tooltip breakdown (green bonuses, red penalties), colony World Seed, favored/banned classes, and active FantasyCE notice.
-- **Per-Colony New-Game Randomizer:** Powered by `WorldComponent_RaceSupport`. Rolls fresh seeded bonuses/penalties **strictly on `Game.InitNewGame()`** and saves them inside your save file — **never rerolls on Save/Load**!
-- **11 Built-in Archetype Presets:** `ArcaneElfFey`, `SturdyDwarfGolem`, `BrutalOrcWarrior`, `DarkVampireUndead`, `DraconicReptilian`, `NimbleBeastkin`, `SyntheticConstruct`, `ExoticBioInsectSlime`, `CelestialAngelic`, `InfernalDemonic`, and `BalancedNomad`.
-- **Aetheric Grimoire / Settings Hub UI:** Dark arcane card layout with gold/violet/emerald/cyan accents, live search, filters (`All / Xeno / Race / On / FCE`), centered `1.00x` deviation slider bars, Copy/Paste, Reset, and active Save Seed pill.
-- **Localization:** English · Русский (`98/98` keys).
+Universal runtime **Race & Xenotype integration** for **A RimWorld of Magic: Aetheric** on **RimWorld 1.7**. Automatically detects every loaded humanlike **Race** (HAR & custom frameworks) and **Biotech Xenotype** at startup with **zero hard dependencies**.
 
 ---
 
-## 🤝 Compatibility
+## Ecosystem & Repositories
 
-### Fantasy CE - Combined Test 5.6.7 (`local.fantasyce.combinedtest`)
-Zero-hard-dependency reflection bridge reads live `FantasyHair.HairMod.Config` rules & modes (`Cultural`, `Exception`, `Dominance`, all 38 affinity keys including `MightShadow → TM_TheShadow`, and legendary flags):
-- **`SmartRespect` (default):** Leaves FantasyCE affinity classes untouched while still applying stat modifiers and non-conflicting class weights.
-- **`FullDeferClassRolls`:** Defers all class spawn multipliers and weights for active FantasyCE xenotypes.
-- **`IgnoreFantasyCe`:** Applies Race Support rules regardless of FantasyCE.
-
-### RWoM Faction Class Weight Presets
-- **`MultiplyRespectBans` (default):** Blends race and faction weights multiplicatively; **never revives `0.0x` faction bans**.
-- **`DeferCustomizedClasses`:** Leaves faction-customized classes untouched.
-- **`RaceSupportOverridesFaction`:** Race Support overrides faction weight.
-
-### Race + Xenotype Stacking
-- **`XenotypeOverridesRace` (default)** · **`RaceOverridesXenotype`** · **`CombineMultiplicative`**
+| Mod | GitHub | Steam Workshop |
+| --- | --- | --- |
+| **A RimWorld of Magic: Aetheric** *(Content)* | [kelnmaari/RWoM](https://github.com/kelnmaari/RWoM) | [3823345404](https://steamcommunity.com/sharedfiles/filedetails/?id=3823345404) |
+| **RWoM Core: Aetheric** *(Shared API)* | [kelnmaari/RWOM-Core](https://github.com/kelnmaari/RWOM-Core) | [3833946439](https://steamcommunity.com/sharedfiles/filedetails/?id=3833946439) |
+| **RWoM Integrations: Aetheric** *(Optional Adapters)* | [kelnmaari/RWOM-Integrations](https://github.com/kelnmaari/RWOM-Integrations) | [3833946677](https://steamcommunity.com/sharedfiles/filedetails/?id=3833946677) |
+| **RWoM: Aether Appliances** *(Addon)* | [kelnmaari/RWOM-Aether-Appliance](https://github.com/kelnmaari/RWOM-Aether-Appliance) | [3860258171](https://steamcommunity.com/sharedfiles/filedetails/?id=3860258171) |
+| **RWoM: Aether Realms** *(Addon)* | [kelnmaari/RWOM-Aether-Realms](https://github.com/kelnmaari/RWOM-Aether-Realms) | [3860261079](https://steamcommunity.com/sharedfiles/filedetails/?id=3860261079) |
+| **RWoM: Aetheric Crystalloid** *(Addon)* | [kelnmaari/RWOM-Aether-Crystalloid](https://github.com/kelnmaari/RWOM-Aether-Crystalloid) | [3861672419](https://steamcommunity.com/sharedfiles/filedetails/?id=3861672419) |
+| **RWoM: Xenotype & Race Support** *(This repo)* | [kelnmaari/RWOM-Race-Support](https://github.com/kelnmaari/RWOM-Race-Support) | [3861877811](https://steamcommunity.com/sharedfiles/filedetails/?id=3861877811) |
 
 ---
 
-## 📦 Installation & Load Order
+## Key Features
 
-1. Subscribe to / install **Harmony** and **A RimWorld of Magic: Aetheric**.
-2. Place `RWOM-Race-Support` in `RimWorld/Mods/`.
-3. Load **after** A RimWorld of Magic, RWoM Integrations, race/xenotype mods, and Fantasy CE (if installed).
+- **Automatic Runtime Detection** — discovers every `XenotypeDef` (Biotech, VRE, Big & Small, Det's, EBSG, Alpha Genes, Aetheric Crystalloid, custom xenotypes) and humanlike `ThingDef` race (Ratkin, Milira, Kiiro, Wolfein, Cinders, Dragonian, Rabbie, Yuran, Maru, Kurin, Kijin, Mincho, Paniel, Androids, and more).
+- **Class Spawn Chances & Per-Class Weights** — scale Mage, Might, and Support trait spawn rates (`0.0x–5.0x`) and set weights/bans per class.
+- **Bonuses & Negative Penalties** — 7 Magic stats, 6 Might stats, and 8 general RimWorld pawn stats applied live with stat breakdown tooltips and zero save bloat.
+- **Visible Racial Affinity Hediff (`TM_RS_RacialBonus`)** — color-coded summary (green bonuses, red penalties), colony World Seed, favored/banned classes, and active FantasyCE notice.
+- **Per-Colony New-Game Randomizer with Point-Buy Balance** — powered by `WorldComponent_RaceSupport`. Rolls strictly on New Game (never rerolls on Save/Load), with weighted pros/cons budget balancing (`Target Score` + `Allowed Variance`).
+- **11 Built-in Archetype Presets** — auto-detection and 1-click presets (`ArcaneElfFey`, `SturdyDwarfGolem`, `BrutalOrcWarrior`, `DarkVampireUndead`, `DraconicReptilian`, `NimbleBeastkin`, `SyntheticConstruct`, `ExoticBioInsectSlime`, `CelestialAngelic`, `InfernalDemonic`, `BalancedNomad`).
+- **Custom Presets & Sharing (`RWOM-RS1:` + XML)** — save global reusable presets in `ModSettings`, display budget badges (`net (+/−)`), share compact `RWOM-RS1:` codes for Discord/Steam comments, or export/import XML files in `Config/RWoM_RaceSupport_Presets/`.
+- **Smart Compatibility** — Fantasy CE 5.6.7 (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`), RWoM faction class presets (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`), and Race + Xenotype stacking modes.
+- **Languages:** English · Русский (`140/140` keys).
 
-## 🧪 Build & Verification
+---
+
+## Requirements & Load Order
+
+1. [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
+2. [A RimWorld of Magic: Aetheric](https://github.com/kelnmaari/RWoM)
+3. Load **after** RWoM, RWoM Integrations, race/xenotype mods, and Fantasy CE (if installed).
+
+---
+
+## Build
 
 ```powershell
 dotnet build Source/TorannMagic.RaceSupport/TorannMagic.RaceSupport.csproj -c Release
 ```
 
-- Verified against RimWorld `1.7.5005` (`0 warnings, 0 errors`, `60/60` headless contract checks, `54/54` live RimWorld 1.7 graphical acceptance checks including `Save → Load` zero-reroll stability).
-- Repository: https://github.com/kelnmaari/RWOM-Race-Support
+---
+
+## Community & License
+
+- **Author:** HUGINN (`kelnmaari`)
+- **Discord:** https://discord.gg/H2KPpBn4w6
+- **Issues / PRs:** [github.com/kelnmaari/RWOM-Race-Support](https://github.com/kelnmaari/RWOM-Race-Support/issues)
+- **License:** **BSD 3-Clause** — see [`LICENSE`](./LICENSE) (Copyright © 2026 HUGINN).
