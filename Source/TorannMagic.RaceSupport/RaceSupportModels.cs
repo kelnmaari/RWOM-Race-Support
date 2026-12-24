@@ -271,6 +271,94 @@ namespace TorannMagic.RaceSupport
         }
     }
 
+    public sealed class CustomRacePreset : IExposable
+    {
+        public const int MaxNameLength = 48;
+
+        public string id = string.Empty;
+        public string name = string.Empty;
+        public RaceProfile template = new RaceProfile();
+
+        public void EnsureValid()
+        {
+            if (string.IsNullOrEmpty(id))
+                id = Guid.NewGuid().ToString("N");
+            name = SanitizeName(name);
+            template ??= new RaceProfile();
+            template.enabled = true;
+            template.appliedPreset = name;
+            template.Normalize();
+        }
+
+        public static string SanitizeName(string raw)
+        {
+            string s = (raw ?? string.Empty).Replace('\r', ' ').Replace('\n', ' ').Trim();
+            if (s.Length > MaxNameLength) s = s.Substring(0, MaxNameLength).Trim();
+            return string.IsNullOrEmpty(s) ? "Custom Preset" : s;
+        }
+
+        public void ApplyTo(RaceProfile target, string targetKey)
+        {
+            if (target == null) return;
+            EnsureValid();
+            var copy = template.Clone(targetKey);
+            target.profileKey = targetKey;
+            target.enabled = true;
+            target.appliedPreset = name;
+            target.mageChanceMult = copy.mageChanceMult;
+            target.fighterChanceMult = copy.fighterChanceMult;
+            target.supportTraitChanceMult = copy.supportTraitChanceMult;
+            target.classWeights = copy.classWeights;
+            target.maxMP = copy.maxMP;
+            target.mpRegenRate = copy.mpRegenRate;
+            target.mpCost = copy.mpCost;
+            target.arcaneDmg = copy.arcaneDmg;
+            target.magicCooldown = copy.magicCooldown;
+            target.magicXpGain = copy.magicXpGain;
+            target.arcaneRes = copy.arcaneRes;
+            target.maxSP = copy.maxSP;
+            target.spRegenRate = copy.spRegenRate;
+            target.spCost = copy.spCost;
+            target.mightPwr = copy.mightPwr;
+            target.mightCooldown = copy.mightCooldown;
+            target.mightXpGain = copy.mightXpGain;
+            target.psychicSensitivity = copy.psychicSensitivity;
+            target.moveSpeed = copy.moveSpeed;
+            target.meleeDamageFactor = copy.meleeDamageFactor;
+            target.rangedCooldown = copy.rangedCooldown;
+            target.incomingDamageFactor = copy.incomingDamageFactor;
+            target.globalLearningFactor = copy.globalLearningFactor;
+            target.mentalBreakThreshold = copy.mentalBreakThreshold;
+            target.workSpeedGlobal = copy.workSpeedGlobal;
+            target.Normalize();
+        }
+
+        public CustomRacePreset Clone()
+        {
+            EnsureValid();
+            var copy = new CustomRacePreset
+            {
+                id = id,
+                name = name,
+                template = template.Clone(string.Empty)
+            };
+            copy.template.enabled = true;
+            copy.template.appliedPreset = name;
+            return copy;
+        }
+
+        public void ExposeData()
+        {
+            Scribe_Values.Look(ref id, "id", string.Empty);
+            Scribe_Values.Look(ref name, "name", string.Empty);
+            Scribe_Deep.Look(ref template, "template");
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                EnsureValid();
+            }
+        }
+    }
+
     public sealed class EffectiveModifiers
     {
         public bool Active;

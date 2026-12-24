@@ -103,4 +103,41 @@
   <TM_RS_TargetScore>Target balance score: {0}</TM_RS_TargetScore>
   <TM_RS_BudgetTolerance>Allowed variance (±): {0}</TM_RS_BudgetTolerance>
   <TM_RS_BudgetSummary>Budget: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>Custom Presets:</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>{0} saved</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ Save</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>Import</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>Export All</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>No custom presets yet. Customize any race or xenotype and click "+ Save" to reuse it globally or share via code/XML.</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>Apply</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>Share</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>Export share code (Discord/chat) or XML file.</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>Update</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>Overwrite this preset with the current profile values.</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>Delete this custom preset.</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>Delete custom preset "{0}"?</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>Save Custom Preset</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>Update Custom Preset</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>Preset name:</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>Save Preset</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>Saved custom preset "{0}".</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>Export Presets ({0})</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>Copy the compact RWOM-RS1 share code for Discord/Steam comments, or save an XML file to Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>Copy Share Code</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>Copy XML</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>Copied share code for {0} preset(s).</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>Copied XML for {0} preset(s).</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>XML file name:</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>Save XML</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>Saved preset file: {0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>Open Folder</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>Import Custom Presets</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>Paste a RWOM-RS1 share code or raw &lt;RWoMRacePresets&gt; XML below, or load an .xml file from Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>Paste Clipboard</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>Load XML File</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>Ready to import {0} preset(s): {1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>Import error: {0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>Import</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>Imported {0} custom preset(s).</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>No .xml files found in {0}.</TM_RS_CP_NoFiles>
 </LanguageData>

@@ -103,4 +103,41 @@
   <TM_RS_TargetScore>Целевой баланс: {0}</TM_RS_TargetScore>
   <TM_RS_BudgetTolerance>Допуск баланса (±): {0}</TM_RS_BudgetTolerance>
   <TM_RS_BudgetSummary>Бюджет: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>Пользовательские пресеты:</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>{0} сохр.</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ Сохранить</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>Импорт</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>Экспорт всех</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>Пока нет своих пресетов. Настройте любую расу или ксенотип и нажмите «+ Сохранить», чтобы использовать пресет везде или делиться им по коду/XML.</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>Примен.</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>Код</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>Экспорт кода для Discord/Steam или файла XML.</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>Обнов.</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>Перезаписать этот пресет текущими параметрами профиля.</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>Удалить этот пресет.</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>Удалить пользовательский пресет «{0}»?</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>Сохранить свой пресет</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>Обновить свой пресет</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>Название пресета:</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>Сохранить</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>Пресет «{0}» сохранён.</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>Экспорт пресетов ({0})</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>Скопируйте короткий код RWOM-RS1 для Discord/Steam или сохраните XML-файл в Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>Копировать код</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>Копировать XML</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>Скопирован код для {0} пресет(а/ов).</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>Скопирован XML для {0} пресет(а/ов).</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>Имя XML-файла:</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>Сохранить XML</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>Файл пресетов сохранён: {0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>Папка</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>Импорт пресетов</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>Вставьте код RWOM-RS1 или XML &lt;RWoMRacePresets&gt; ниже либо загрузите .xml из Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>Из буфера</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>Открыть XML</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>Готово к импорту ({0}): {1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>Ошибка импорта: {0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>Импортировать</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>Импортировано пресетов: {0}.</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>В папке {0} нет .xml файлов.</TM_RS_CP_NoFiles>
 </LanguageData>

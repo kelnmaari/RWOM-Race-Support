@@ -326,9 +326,14 @@ namespace TorannMagic.RaceSupport
         private void DrawOverviewTab(Rect rect, RaceSupportSettings s, RaceIdentityEntry entry, RaceProfile profile, bool fromWorld)
         {
             float w = rect.width - 16f;
-            float totalH = 490f;
+            int cols = 3;
+            int rows = Mathf.CeilToInt(ArchetypePresets.SelectableArchetypes.Length / (float)cols);
+            float presetCardH = 44f + rows * 38f + 10f;
+            var customList = s.customPresets ?? new List<CustomRacePreset>();
+            float customCardH = customList.Count == 0 ? 120f : (82f + customList.Count * 36f + 10f);
+            float totalH = 138f + presetCardH + 10f + customCardH + 16f;
             var fceSnap = entry.Kind == RaceEntryKind.Xenotype ? FantasyCeBridge.GetSnapshot(entry.DefName) : null;
-            if (fceSnap != null && fceSnap.ProfileActive) totalH += 56f;
+            if (fceSnap != null && fceSnap.ProfileActive) totalH += 58f;
 
             Widgets.BeginScrollView(rect, ref editorScroll, new Rect(0f, 0f, w, totalH));
             float y = 0f;
@@ -425,9 +430,7 @@ namespace TorannMagic.RaceSupport
             }
 
             // Card 2: Archetype Presets Grid (styled cards with colored left bars!)
-            int cols = 3;
-            int rows = Mathf.CeilToInt(ArchetypePresets.SelectableArchetypes.Length / (float)cols);
-            float cardH = 44f + rows * 38f + 10f;
+            float cardH = presetCardH;
             Rect presetCard = new Rect(0f, y, w, cardH);
             RaceSupportTheme.DrawCardFrame(presetCard, RaceSupportTheme.GoldAccent);
             RaceSupportTheme.DrawCardHeader(presetCard, "TM_RS_PresetGridTitle".Translate(), null, RaceSupportTheme.GoldAccent);
@@ -462,7 +465,120 @@ namespace TorannMagic.RaceSupport
                     EnsureStored(s, entry, profile);
                 }
             }
+            y += cardH + 10f;
+
+            // Card 3: Custom Presets (global ModSettings + Share code / XML export & import)
+            DrawCustomPresetsCard(new Rect(0f, y, w, customCardH), s, entry, profile, customList);
             Widgets.EndScrollView();
+        }
+
+        private void DrawCustomPresetsCard(Rect card, RaceSupportSettings s, RaceIdentityEntry entry, RaceProfile profile, List<CustomRacePreset> customList)
+        {
+            RaceSupportTheme.DrawCardFrame(card, RaceSupportTheme.ArcaneViolet);
+            RaceSupportTheme.DrawCardHeader(card, "TM_RS_CP_CardTitle".Translate(), null, RaceSupportTheme.ArcaneViolet,
+                "TM_RS_CP_CountBadge".Translate(customList.Count), RaceSupportTheme.ArcaneViolet);
+
+            float tbW = (card.width - 24f - 16f) / 3f;
+            float tbY = card.y + 38f;
+            if (RaceSupportTheme.DrawStyledButton(new Rect(card.x + 12f, tbY, tbW, 24f), "TM_RS_CP_SaveCurrent".Translate(), RaceSupportTheme.GoldAccent, primary: true))
+            {
+                Find.WindowStack.Add(new Dialog_SaveCustomPreset(profile, entry.Label));
+            }
+            if (RaceSupportTheme.DrawStyledButton(new Rect(card.x + 12f + tbW + 8f, tbY, tbW, 24f), "TM_RS_CP_ImportShort".Translate(), RaceSupportTheme.EmeraldAccent))
+            {
+                Find.WindowStack.Add(new Dialog_ImportCustomPresets());
+            }
+            if (RaceSupportTheme.DrawStyledButton(new Rect(card.x + 12f + (tbW + 8f) * 2f, tbY, tbW, 24f), "TM_RS_CP_ExportAll".Translate(), RaceSupportTheme.CyanAccent, enabled: customList.Count > 0))
+            {
+                Find.WindowStack.Add(new Dialog_ExportCustomPresets(customList, "rwom_race_presets"));
+            }
+
+            if (customList.Count == 0)
+            {
+                Text.Font = GameFont.Tiny;
+                GUI.color = RaceSupportTheme.MutedText;
+                Widgets.Label(new Rect(card.x + 12f, tbY + 32f, card.width - 24f, 40f), "TM_RS_CP_EmptyHint".Translate());
+                GUI.color = Color.white;
+                Text.Font = GameFont.Small;
+                return;
+            }
+
+            float ry = tbY + 34f;
+            for (int i = 0; i < customList.Count; i++)
+            {
+                var cp = customList[i];
+                if (cp == null) continue;
+                cp.EnsureValid();
+                bool isActive = string.Equals(profile.appliedPreset, cp.name, StringComparison.Ordinal);
+
+                Rect row = new Rect(card.x + 12f, ry, card.width - 24f, 31f);
+                Widgets.DrawBoxSolid(row, isActive ? RaceSupportTheme.CardSelectedBg : (i % 2 == 1 ? new Color(0.14f, 0.16f, 0.21f, 0.85f) : RaceSupportTheme.ButtonBg));
+                GUI.color = isActive ? RaceSupportTheme.ArcaneViolet : RaceSupportTheme.CardBorder;
+                Widgets.DrawBox(row, 1);
+                Widgets.DrawBoxSolid(new Rect(row.x, row.y, 3f, row.height), isActive ? RaceSupportTheme.ArcaneViolet : RaceSupportTheme.EmeraldAccent);
+                GUI.color = Color.white;
+
+                // Right-side action buttons
+                float bx = row.xMax - 4f;
+                float delW = 24f;
+                bx -= delW;
+                if (RaceSupportTheme.DrawStyledButton(new Rect(bx, row.y + 4f, delW, 23f), "×", RaceSupportTheme.CrimsonAccent, danger: true, tooltip: "TM_RS_CP_DeleteTip".Translate()))
+                {
+                    var captured = cp;
+                    Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
+                        "TM_RS_CP_DeleteConfirm".Translate(captured.name),
+                        () =>
+                        {
+                            s.RemoveCustomPreset(captured.id);
+                            s.Write();
+                        },
+                        destructive: true));
+                }
+                bx -= 4f;
+                float updW = 54f;
+                bx -= updW;
+                if (RaceSupportTheme.DrawStyledButton(new Rect(bx, row.y + 4f, updW, 23f), "TM_RS_CP_UpdateShort".Translate(), tooltip: "TM_RS_CP_UpdateTip".Translate()))
+                {
+                    Find.WindowStack.Add(new Dialog_SaveCustomPreset(profile, cp.name, cp.id));
+                }
+                bx -= 4f;
+                float shrW = 52f;
+                bx -= shrW;
+                if (RaceSupportTheme.DrawStyledButton(new Rect(bx, row.y + 4f, shrW, 23f), "TM_RS_CP_Share".Translate(), RaceSupportTheme.ArcaneViolet, tooltip: "TM_RS_CP_ShareTip".Translate()))
+                {
+                    Find.WindowStack.Add(new Dialog_ExportCustomPresets(new[] { cp }, cp.name));
+                }
+                bx -= 4f;
+                float appW = 56f;
+                bx -= appW;
+                if (RaceSupportTheme.DrawStyledButton(new Rect(bx, row.y + 4f, appW, 23f), "TM_RS_CP_Apply".Translate(), RaceSupportTheme.EmeraldAccent, primary: isActive))
+                {
+                    cp.ApplyTo(profile, entry.ProfileKey);
+                    EnsureStored(s, entry, profile);
+                }
+
+                // Budget readout pill
+                var b = ArchetypePresets.CalculateBudget(cp.template, includePawnStats: true);
+                string netStr = (b.Net >= 0f ? "+" : string.Empty) + b.Net.ToString("0");
+                Color bc = Mathf.Abs(b.Net - s.randomTargetScore) <= s.randomBudgetTolerance
+                    ? RaceSupportTheme.EmeraldAccent
+                    : (b.Net > s.randomTargetScore ? RaceSupportTheme.GoldAccent : RaceSupportTheme.CrimsonAccent);
+                float badgeW = 92f;
+                bx -= (badgeW + 6f);
+                RaceSupportTheme.DrawPillBadge(new Rect(bx, row.y + 6f, badgeW, 19f), $"{netStr} (+{b.Positive:0}/-{b.Negative:0})", bc);
+
+                // Preset name
+                Text.Font = GameFont.Tiny;
+                Text.Anchor = TextAnchor.MiddleLeft;
+                GUI.color = isActive ? RaceSupportTheme.GoldAccent : RaceSupportTheme.BodyText;
+                float nameW = Mathf.Max(60f, bx - row.x - 14f);
+                Widgets.Label(new Rect(row.x + 8f, row.y, nameW, row.height), cp.name);
+                Text.Anchor = TextAnchor.UpperLeft;
+                Text.Font = GameFont.Small;
+                GUI.color = Color.white;
+
+                ry += 36f;
+            }
         }
 
         private void DrawClassesTab(Rect rect, RaceSupportSettings s, RaceIdentityEntry entry, RaceProfile profile)

@@ -33,8 +33,81 @@ namespace TorannMagic.RaceSupport
         public float randomBudgetTolerance = 6f;
 
         public Dictionary<string, RaceProfile> profiles = new Dictionary<string, RaceProfile>(StringComparer.Ordinal);
+        public List<CustomRacePreset> customPresets = new List<CustomRacePreset>();
 
         public static RaceSupportSettings Instance { get; set; }
+
+        public CustomRacePreset SaveCustomPreset(string name, RaceProfile source, string existingId = null)
+        {
+            customPresets ??= new List<CustomRacePreset>();
+            string cleanName = CustomRacePreset.SanitizeName(name);
+            var tpl = (source ?? new RaceProfile()).Clone(string.Empty);
+            tpl.enabled = true;
+            tpl.appliedPreset = cleanName;
+            tpl.Normalize();
+
+            if (!string.IsNullOrEmpty(existingId))
+            {
+                var found = customPresets.FirstOrDefault(p => p != null && p.id == existingId);
+                if (found != null)
+                {
+                    found.name = cleanName;
+                    found.template = tpl;
+                    found.EnsureValid();
+                    return found;
+                }
+            }
+
+            var preset = new CustomRacePreset
+            {
+                id = Guid.NewGuid().ToString("N"),
+                name = cleanName,
+                template = tpl
+            };
+            preset.EnsureValid();
+            customPresets.Add(preset);
+            return preset;
+        }
+
+        public bool RemoveCustomPreset(string id)
+        {
+            if (customPresets == null || string.IsNullOrEmpty(id)) return false;
+            return customPresets.RemoveAll(p => p == null || p.id == id) > 0;
+        }
+
+        public int AddImportedPresets(IReadOnlyList<CustomRacePreset> incoming)
+        {
+            if (incoming == null || incoming.Count == 0) return 0;
+            customPresets ??= new List<CustomRacePreset>();
+            var usedNames = new HashSet<string>(
+                customPresets.Where(p => p != null).Select(p => p.name),
+                StringComparer.OrdinalIgnoreCase);
+
+            int added = 0;
+            for (int i = 0; i < incoming.Count; i++)
+            {
+                var src = incoming[i];
+                if (src == null) continue;
+                var clone = src.Clone();
+                clone.id = Guid.NewGuid().ToString("N");
+
+                string baseName = clone.name;
+                string finalName = baseName;
+                int suffix = 2;
+                while (!usedNames.Add(finalName))
+                {
+                    string tail = $" ({suffix++})";
+                    int maxBase = Math.Max(1, CustomRacePreset.MaxNameLength - tail.Length);
+                    string trimmedBase = baseName.Length > maxBase ? baseName.Substring(0, maxBase).Trim() : baseName;
+                    finalName = trimmedBase + tail;
+                }
+                clone.name = finalName;
+                clone.template.appliedPreset = finalName;
+                customPresets.Add(clone);
+                added++;
+            }
+            return added;
+        }
 
         public RaceProfile GetProfile(string profileKey)
         {
@@ -108,10 +181,25 @@ namespace TorannMagic.RaceSupport
             }
 
             Scribe_Collections.Look(ref profiles, "profiles", LookMode.Value, LookMode.Deep);
+            Scribe_Collections.Look(ref customPresets, "customPresets", LookMode.Deep);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 profiles ??= new Dictionary<string, RaceProfile>(StringComparer.Ordinal);
+                customPresets ??= new List<CustomRacePreset>();
+                var seenPresetIds = new HashSet<string>(StringComparer.Ordinal);
+                for (int i = customPresets.Count - 1; i >= 0; i--)
+                {
+                    var cp = customPresets[i];
+                    if (cp == null)
+                    {
+                        customPresets.RemoveAt(i);
+                        continue;
+                    }
+                    cp.EnsureValid();
+                    if (!seenPresetIds.Add(cp.id))
+                        cp.id = Guid.NewGuid().ToString("N");
+                }
                 randomVariance = RaceProfile.Clamp(randomVariance, 0.05f, 0.85f);
                 randomTargetScore = (float)Math.Round(UnityEngine.Mathf.Clamp(randomTargetScore, -50f, 50f), 0);
                 randomBudgetTolerance = (float)Math.Round(UnityEngine.Mathf.Clamp(randomBudgetTolerance, 0f, 30f), 0);
