@@ -28,6 +28,9 @@ namespace TorannMagic.RaceSupport
         public bool randomIncludeClassWeights = true;
         public bool randomIncludePawnStats = true;
         public bool randomBiasByArchetype = true;
+        public bool randomBalanceBudget = true;
+        public float randomTargetScore = 0f;
+        public float randomBudgetTolerance = 6f;
 
         public Dictionary<string, RaceProfile> profiles = new Dictionary<string, RaceProfile>(StringComparer.Ordinal);
 
@@ -90,6 +93,9 @@ namespace TorannMagic.RaceSupport
             Scribe_Values.Look(ref randomIncludeClassWeights, "randomIncludeClassWeights", true);
             Scribe_Values.Look(ref randomIncludePawnStats, "randomIncludePawnStats", true);
             Scribe_Values.Look(ref randomBiasByArchetype, "randomBiasByArchetype", true);
+            Scribe_Values.Look(ref randomBalanceBudget, "randomBalanceBudget", true);
+            Scribe_Values.Look(ref randomTargetScore, "randomTargetScore", 0f);
+            Scribe_Values.Look(ref randomBudgetTolerance, "randomBudgetTolerance", 6f);
 
             // Serialize only modified/enabled profiles to keep ModSettings compact and clean
             if (Scribe.mode == LoadSaveMode.Saving && profiles != null)
@@ -107,6 +113,8 @@ namespace TorannMagic.RaceSupport
             {
                 profiles ??= new Dictionary<string, RaceProfile>(StringComparer.Ordinal);
                 randomVariance = RaceProfile.Clamp(randomVariance, 0.05f, 0.85f);
+                randomTargetScore = (float)Math.Round(UnityEngine.Mathf.Clamp(randomTargetScore, -50f, 50f), 0);
+                randomBudgetTolerance = (float)Math.Round(UnityEngine.Mathf.Clamp(randomBudgetTolerance, 0f, 30f), 0);
                 foreach (var kv in profiles)
                 {
                     if (kv.Value != null)

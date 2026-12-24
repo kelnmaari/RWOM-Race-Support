@@ -98,4 +98,9 @@
   <TM_RS_HediffPenalized>Редкие/запрещённые классы: {0}</TM_RS_HediffPenalized>
   <TM_RS_HediffFceNote>Активен профиль FantasyCE 5.6.7 ({0}, учтено аффинити: {1})</TM_RS_HediffFceNote>
   <TM_RS_CompatHeader>Совместимость и правила колонии</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>Балансировать плюсы и минусы по весам (только рандом)</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>Включите «Разрешить штрафы» выше для балансировки профилей.</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>Целевой баланс: {0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>Допуск баланса (±): {0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>Бюджет: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
 </LanguageData>

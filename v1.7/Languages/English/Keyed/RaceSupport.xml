@@ -98,4 +98,9 @@
   <TM_RS_HediffPenalized>Reduced/banned classes: {0}</TM_RS_HediffPenalized>
   <TM_RS_HediffFceNote>FantasyCE 5.6.7 active ({0}, {1} affinities respected)</TM_RS_HediffFceNote>
   <TM_RS_CompatHeader>Compatibility &amp; Colony Rules</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>Balance pros &amp; cons by stat weight (randomizer only)</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>Enable "Allow negative penalties" above to balance profiles.</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>Target balance score: {0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>Allowed variance (±): {0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>Budget: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
 </LanguageData>

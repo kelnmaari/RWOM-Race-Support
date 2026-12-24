@@ -350,7 +350,28 @@ namespace TorannMagic.RaceSupport
                 EnsureStored(s, entry, profile);
             }
 
-            if (!string.IsNullOrEmpty(profile.appliedPreset))
+            if (profile.enabled)
+            {
+                var budget = ArchetypePresets.CalculateBudget(profile, includePawnStats: true);
+                Color budgetCol = Mathf.Abs(budget.Net - s.randomTargetScore) <= s.randomBudgetTolerance
+                    ? RaceSupportTheme.EmeraldAccent
+                    : (budget.Net > s.randomTargetScore ? RaceSupportTheme.GoldAccent : RaceSupportTheme.CrimsonAccent);
+                string netStr = (budget.Net >= 0f ? "+" : string.Empty) + budget.Net.ToString("0");
+                Text.Font = GameFont.Tiny;
+                if (!string.IsNullOrEmpty(profile.appliedPreset))
+                {
+                    GUI.color = RaceSupportTheme.GoldAccent;
+                    Widgets.Label(new Rect(12f, y + 76f, (w - 24f) * 0.52f, 18f), "TM_RS_CurrentPreset".Translate(profile.appliedPreset));
+                }
+                GUI.color = budgetCol;
+                Text.Anchor = TextAnchor.UpperRight;
+                Widgets.Label(new Rect(12f + (w - 24f) * 0.45f, y + 76f, (w - 24f) * 0.55f, 18f),
+                    "TM_RS_BudgetSummary".Translate(netStr, budget.Positive.ToString("0"), budget.Negative.ToString("0")));
+                Text.Anchor = TextAnchor.UpperLeft;
+                GUI.color = Color.white;
+                Text.Font = GameFont.Small;
+            }
+            else if (!string.IsNullOrEmpty(profile.appliedPreset))
             {
                 Text.Font = GameFont.Tiny;
                 GUI.color = RaceSupportTheme.GoldAccent;
@@ -368,7 +389,7 @@ namespace TorannMagic.RaceSupport
             }
             if (RaceSupportTheme.DrawStyledButton(new Rect(12f + (bw + 5f), btnY, bw, 24f), "TM_RS_RandomizeThis".Translate(), RaceSupportTheme.ArcaneViolet))
             {
-                ArchetypePresets.RandomizeProfile(profile, entry, s.randomSeed, s.randomVariance, s.randomIncludeNegatives, s.randomIncludeClassWeights, s.randomIncludePawnStats, s.randomBiasByArchetype, AllClassKeys());
+                ArchetypePresets.RandomizeProfile(profile, entry, s.randomSeed, s.randomVariance, s.randomIncludeNegatives, s.randomIncludeClassWeights, s.randomIncludePawnStats, s.randomBiasByArchetype, AllClassKeys(), s.randomBalanceBudget, s.randomTargetScore, s.randomBudgetTolerance);
                 EnsureStored(s, entry, profile);
             }
             if (RaceSupportTheme.DrawStyledButton(new Rect(12f + (bw + 5f) * 2f, btnY, bw, 24f), "TM_RS_Copy".Translate()))
@@ -628,7 +649,8 @@ namespace TorannMagic.RaceSupport
 
             // Card 2: Deterministic Randomizer & Actions
             var wcActive = WorldComponent_RaceSupport.Current;
-            float c2H = 38f + 28f + 30f + 4 * 24f + (wcActive != null ? 36f : 0f) + 66f + 12f;
+            float budgetExtraH = 24f + (s.randomBalanceBudget ? (s.randomIncludeNegatives ? 54f : 22f) : 0f);
+            float c2H = 38f + 28f + 30f + 4 * 24f + budgetExtraH + (wcActive != null ? 36f : 0f) + 66f + 12f;
             Rect c2 = new Rect(0f, y, w, c2H);
             RaceSupportTheme.DrawCardFrame(c2, RaceSupportTheme.ArcaneViolet);
             RaceSupportTheme.DrawCardHeader(c2, "TM_RS_RandomizerHeader".Translate(), null, RaceSupportTheme.ArcaneViolet);
@@ -651,7 +673,33 @@ namespace TorannMagic.RaceSupport
             Widgets.CheckboxLabeled(new Rect(12f, cy, w - 24f, 22f), "TM_RS_IncludeNegatives".Translate(), ref s.randomIncludeNegatives); cy += 24f;
             Widgets.CheckboxLabeled(new Rect(12f, cy, w - 24f, 22f), "TM_RS_IncludeWeights".Translate(), ref s.randomIncludeClassWeights); cy += 24f;
             Widgets.CheckboxLabeled(new Rect(12f, cy, w - 24f, 22f), "TM_RS_IncludePawnStats".Translate(), ref s.randomIncludePawnStats); cy += 24f;
-            Widgets.CheckboxLabeled(new Rect(12f, cy, w - 24f, 22f), "TM_RS_BiasByArchetype".Translate(), ref s.randomBiasByArchetype); cy += 28f;
+            Widgets.CheckboxLabeled(new Rect(12f, cy, w - 24f, 22f), "TM_RS_BiasByArchetype".Translate(), ref s.randomBiasByArchetype); cy += 24f;
+            Widgets.CheckboxLabeled(new Rect(12f, cy, w - 24f, 22f), "TM_RS_BalanceBudget".Translate(), ref s.randomBalanceBudget); cy += 24f;
+            if (s.randomBalanceBudget)
+            {
+                if (!s.randomIncludeNegatives)
+                {
+                    GUI.color = RaceSupportTheme.MutedText;
+                    Widgets.Label(new Rect(24f, cy, w - 36f, 20f), "TM_RS_BalanceNeedsNegatives".Translate());
+                    GUI.color = Color.white;
+                    cy += 22f;
+                }
+                else
+                {
+                    string targetText = (s.randomTargetScore >= 0f ? "+" : string.Empty) + s.randomTargetScore.ToString("0");
+                    Text.Anchor = TextAnchor.MiddleLeft;
+                    Widgets.Label(new Rect(24f, cy, 190f, 22f), "TM_RS_TargetScore".Translate(targetText));
+                    Text.Anchor = TextAnchor.UpperLeft;
+                    s.randomTargetScore = (float)Math.Round(Widgets.HorizontalSlider(new Rect(218f, cy + 4f, w - 238f, 18f), s.randomTargetScore, -30f, 30f), 0);
+                    cy += 26f;
+
+                    Text.Anchor = TextAnchor.MiddleLeft;
+                    Widgets.Label(new Rect(24f, cy, 190f, 22f), "TM_RS_BudgetTolerance".Translate(s.randomBudgetTolerance.ToString("0")));
+                    Text.Anchor = TextAnchor.UpperLeft;
+                    s.randomBudgetTolerance = (float)Math.Round(Widgets.HorizontalSlider(new Rect(218f, cy + 4f, w - 238f, 18f), s.randomBudgetTolerance, 0f, 20f), 0);
+                    cy += 28f;
+                }
+            }
             Text.Font = GameFont.Small;
 
             float bw = (w - 24f - 10f) / 2f;
@@ -674,7 +722,7 @@ namespace TorannMagic.RaceSupport
                     var p = wcActive != null && wcActive.initializedForWorld
                         ? (wcActive.GetProfile(all[i].ProfileKey) ?? new RaceProfile { profileKey = all[i].ProfileKey })
                         : s.GetOrCreateProfile(all[i].ProfileKey);
-                    ArchetypePresets.RandomizeProfile(p, all[i], s.randomSeed, s.randomVariance, s.randomIncludeNegatives, s.randomIncludeClassWeights, s.randomIncludePawnStats, s.randomBiasByArchetype, classKeys);
+                    ArchetypePresets.RandomizeProfile(p, all[i], s.randomSeed, s.randomVariance, s.randomIncludeNegatives, s.randomIncludeClassWeights, s.randomIncludePawnStats, s.randomBiasByArchetype, classKeys, s.randomBalanceBudget, s.randomTargetScore, s.randomBudgetTolerance);
                     if (wcActive != null && wcActive.initializedForWorld) wcActive.SetProfile(all[i].ProfileKey, p);
                 }
                 RaceSupportEngine.ForceRefreshActivePawns();

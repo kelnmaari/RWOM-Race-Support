@@ -280,6 +280,149 @@ namespace TorannMagic.RaceSupport
             }
         }
 
+        public readonly struct ProfileBudget
+        {
+            public readonly float Positive;
+            public readonly float Negative;
+            public float Net => Positive - Negative;
+
+            public ProfileBudget(float positive, float negative)
+            {
+                Positive = positive;
+                Negative = negative;
+            }
+        }
+
+        private sealed class StatBudgetEntry
+        {
+            public readonly Func<RaceProfile, float> Get;
+            public readonly Action<RaceProfile, float> Set;
+            public readonly float Weight;
+            public readonly bool LowerIsBetter;
+            public readonly float Min;
+            public readonly float Max;
+            public readonly bool IsPawnStat;
+
+            public StatBudgetEntry(
+                Func<RaceProfile, float> get,
+                Action<RaceProfile, float> set,
+                float weight,
+                bool lowerIsBetter,
+                float min,
+                float max,
+                bool isPawnStat = false)
+            {
+                Get = get;
+                Set = set;
+                Weight = weight;
+                LowerIsBetter = lowerIsBetter;
+                Min = min;
+                Max = max;
+                IsPawnStat = isPawnStat;
+            }
+        }
+
+        // Point-buy weights (per +1% favorable shift from 1.00x).
+        // Spawn chances & class weights are intentionally excluded — they control specialization, not power.
+        private static readonly StatBudgetEntry[] BudgetEntries =
+        {
+            // Magic (7)
+            new(p => p.maxMP, (p, v) => p.maxMP = v, 1.0f, false, RaceProfile.MinStatMult, RaceProfile.MaxStatMult),
+            new(p => p.mpRegenRate, (p, v) => p.mpRegenRate = v, 1.1f, false, RaceProfile.MinStatMult, RaceProfile.MaxStatMult),
+            new(p => p.mpCost, (p, v) => p.mpCost = v, 1.1f, true, 0.45f, 2.00f),
+            new(p => p.arcaneDmg, (p, v) => p.arcaneDmg = v, 1.4f, false, 0.50f, 2.50f),
+            new(p => p.magicCooldown, (p, v) => p.magicCooldown = v, 1.1f, true, 0.50f, 1.85f),
+            new(p => p.magicXpGain, (p, v) => p.magicXpGain = v, 0.6f, false, 0.50f, 2.25f),
+            new(p => p.arcaneRes, (p, v) => p.arcaneRes = v, 1.0f, false, 0.50f, 2.00f),
+
+            // Might (6)
+            new(p => p.maxSP, (p, v) => p.maxSP = v, 1.0f, false, RaceProfile.MinStatMult, RaceProfile.MaxStatMult),
+            new(p => p.spRegenRate, (p, v) => p.spRegenRate = v, 1.1f, false, RaceProfile.MinStatMult, RaceProfile.MaxStatMult),
+            new(p => p.spCost, (p, v) => p.spCost = v, 1.1f, true, 0.45f, 2.00f),
+            new(p => p.mightPwr, (p, v) => p.mightPwr = v, 1.4f, false, 0.50f, 2.50f),
+            new(p => p.mightCooldown, (p, v) => p.mightCooldown = v, 1.1f, true, 0.50f, 1.85f),
+            new(p => p.mightXpGain, (p, v) => p.mightXpGain = v, 0.6f, false, 0.50f, 2.25f),
+
+            // General RimWorld pawn stats (8)
+            new(p => p.psychicSensitivity, (p, v) => p.psychicSensitivity = v, 0.4f, false, 0.40f, 2.10f, true),
+            new(p => p.moveSpeed, (p, v) => p.moveSpeed = v, 1.5f, false, 0.70f, 1.45f, true),
+            new(p => p.meleeDamageFactor, (p, v) => p.meleeDamageFactor = v, 1.1f, false, 0.60f, 1.70f, true),
+            new(p => p.rangedCooldown, (p, v) => p.rangedCooldown = v, 1.1f, true, 0.65f, 1.55f, true),
+            new(p => p.incomingDamageFactor, (p, v) => p.incomingDamageFactor = v, 1.6f, true, 0.65f, 1.50f, true),
+            new(p => p.globalLearningFactor, (p, v) => p.globalLearningFactor = v, 0.7f, false, 0.60f, 1.60f, true),
+            new(p => p.mentalBreakThreshold, (p, v) => p.mentalBreakThreshold = v, 0.7f, true, 0.65f, 1.45f, true),
+            new(p => p.workSpeedGlobal, (p, v) => p.workSpeedGlobal = v, 1.4f, false, 0.65f, 1.55f, true)
+        };
+
+        public static ProfileBudget CalculateBudget(RaceProfile p, bool includePawnStats = true)
+        {
+            if (p == null) return default;
+            float pos = 0f;
+            float neg = 0f;
+            for (int i = 0; i < BudgetEntries.Length; i++)
+            {
+                var e = BudgetEntries[i];
+                if (e.IsPawnStat && !includePawnStats) continue;
+                float val = e.Get(p);
+                float signed = (e.LowerIsBetter ? (1f - val) : (val - 1f)) * 100f * e.Weight;
+                if (signed >= 0f) pos += signed;
+                else neg += -signed;
+            }
+            return new ProfileBudget(pos, neg);
+        }
+
+        private static void BalanceProfileToBudget(RaceProfile p, System.Random rng, bool includePawnStats, float targetScore, float tolerance)
+        {
+            tolerance = Math.Max(0f, tolerance);
+            var pool = new List<StatBudgetEntry>(BudgetEntries.Length);
+            for (int i = 0; i < BudgetEntries.Length; i++)
+            {
+                if (!BudgetEntries[i].IsPawnStat || includePawnStats)
+                    pool.Add(BudgetEntries[i]);
+            }
+            if (pool.Count == 0) return;
+
+            for (int iter = 0; iter < 240; iter++)
+            {
+                float diff = CalculateBudget(p, includePawnStats).Net - targetScore;
+                if (Mathf.Abs(diff) <= tolerance) break;
+
+                // diff > 0 => profile is too strong; shift value toward penalty direction.
+                // diff < 0 => profile is too weak; shift value toward bonus direction.
+                bool needWeaker = diff > 0f;
+
+                // Collect candidates that still have headroom in the needed direction.
+                // Prefer balancing stats currently leaning the opposite way so no single huge debuff dominates.
+                var preferred = new List<StatBudgetEntry>();
+                var fallback = new List<StatBudgetEntry>();
+                for (int i = 0; i < pool.Count; i++)
+                {
+                    var e = pool[i];
+                    float v = e.Get(p);
+                    bool increaseRaw = needWeaker ? e.LowerIsBetter : !e.LowerIsBetter;
+                    bool hasRoom = increaseRaw ? (v < e.Max - 0.009f) : (v > e.Min + 0.009f);
+                    if (!hasRoom) continue;
+
+                    float signed = (e.LowerIsBetter ? (1f - v) : (v - 1f)) * 100f * e.Weight;
+                    bool onExcessSide = needWeaker ? (signed > 1f) : (signed < -1f);
+                    if (onExcessSide) preferred.Add(e);
+                    else fallback.Add(e);
+                }
+
+                var pickList = preferred.Count > 0 ? preferred : fallback;
+                if (pickList.Count == 0) break;
+
+                var chosen = pickList[rng.Next(pickList.Count)];
+                float cur = chosen.Get(p);
+                float maxStep = Mathf.Clamp(Mathf.Abs(diff) / (100f * chosen.Weight), 0.01f, 0.05f);
+                float step = (float)Math.Max(0.01, Math.Round(maxStep, 2));
+                bool up = needWeaker ? chosen.LowerIsBetter : !chosen.LowerIsBetter;
+                float next = RaceProfile.Clamp(cur + (up ? step : -step), chosen.Min, chosen.Max);
+                if (Mathf.Abs(next - cur) < 0.005f) continue;
+                chosen.Set(p, next);
+            }
+        }
+
         /// <summary>
         /// Deterministic per-profile randomizer. Supports positive bonuses AND negative penalties,
         /// randomized mage/fighter spawn chances, and randomized per-class weights.
@@ -294,6 +437,22 @@ namespace TorannMagic.RaceSupport
             bool includePawnStats,
             bool biasByArchetype,
             IReadOnlyList<string> availableClassKeys)
+            => RandomizeProfile(p, entry, seed, variance, includeNegatives, includeClassWeights, includePawnStats, biasByArchetype, availableClassKeys,
+                balanceBudget: false, targetScore: 0f, budgetTolerance: 6f);
+
+        public static void RandomizeProfile(
+            RaceProfile p,
+            RaceIdentityEntry entry,
+            int seed,
+            float variance,
+            bool includeNegatives,
+            bool includeClassWeights,
+            bool includePawnStats,
+            bool biasByArchetype,
+            IReadOnlyList<string> availableClassKeys,
+            bool balanceBudget,
+            float targetScore,
+            float budgetTolerance)
         {
             if (p == null) return;
             variance = Mathf.Clamp(variance, 0.05f, 0.85f);
@@ -375,6 +534,11 @@ namespace TorannMagic.RaceSupport
                     float mult = rng.NextDouble() < 0.20 ? 0f : RaceProfile.Clamp(0.15f + (float)rng.NextDouble() * 0.45f, 0.1f, 0.65f);
                     p.SetClassWeight(k, mult);
                 }
+            }
+
+            if (balanceBudget && includeNegatives)
+            {
+                BalanceProfileToBudget(p, rng, includePawnStats, targetScore, budgetTolerance);
             }
 
             p.Normalize();

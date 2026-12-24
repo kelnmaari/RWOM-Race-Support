@@ -120,7 +120,10 @@ namespace TorannMagic.RaceSupport
                     settings.randomIncludeClassWeights,
                     settings.randomIncludePawnStats,
                     settings.randomBiasByArchetype,
-                    classKeys);
+                    classKeys,
+                    settings.randomBalanceBudget,
+                    settings.randomTargetScore,
+                    settings.randomBudgetTolerance);
                 worldProfiles[entry.ProfileKey] = profile;
                 rolled++;
             }
