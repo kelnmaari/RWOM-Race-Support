@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>RWoM: Race Support'u etkinleştir</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} ksenotip • {1} ırk • {2} etkin • FantasyCE: {3}</TM_RS_Summary>
+  <TM_RS_FceActive>Bağlı (AÇIK)</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>Algılandı (Büyü KAPALI)</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>Yüklü değil</TM_RS_FceMissing>
+  <TM_RS_FilterAll>Tümü</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>Kseno</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>Irk</TM_RS_FilterRace>
+  <TM_RS_FilterMod>Açık</TM_RS_FilterMod>
+  <TM_RS_TabOverview>Genel Bakış</TM_RS_TabOverview>
+  <TM_RS_TabClasses>Sınıflar</TM_RS_TabClasses>
+  <TM_RS_TabStats>Büyü/Kudret</TM_RS_TabStats>
+  <TM_RS_TabPawn>İstatistikler</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>Genel</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>Soldan bir ırk veya ksenotip seçin.</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>Bu ırk / ksenotip için özel profili etkinleştir</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>Mevcut hazır ayar: {0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>FantasyCE 5.6.7 profili etkin — Mod: {0} • {1} yatkınlık ({2} efsanevi) • Uyum: {3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>Otomatik Ayar</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>Bunu Rastgeleleştir</TM_RS_RandomizeThis>
+  <TM_RS_Copy>Kopyala</TM_RS_Copy>
+  <TM_RS_Paste>Yapıştır</TM_RS_Paste>
+  <TM_RS_ResetProfile>Profili Sıfırla</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>Arketip Hazır Ayarı Uygula:</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>Elf / Peri / Arkana</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>Cüce / Golem</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>Ork / Vahşi</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>Vampir / Ölümsüz</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>Ejderha / Sürüngen</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>Canavarsı / Çevik</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>Android / Sentetik</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>Balçık / Biyo / Böcek</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>Melek / Göksel</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>İblis / Cehennemi</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>Dengeli</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>Büyücü doğma şansı</TM_RS_MageChance>
+  <TM_RS_FighterChance>Kudret sınıfı doğma şansı</TM_RS_FighterChance>
+  <TM_RS_SupportChance>Destek özelliği şansı</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>Sınıf başına ağırlıklar:</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>Ağırlıkları Sıfırla</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>Büyü Değiştiricileri (bonuslar &amp; cezalar)</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>Kudret Değiştiricileri (bonuslar &amp; cezalar)</TM_RS_MightHeader>
+  <TM_RS_MaxMP>Maks. Mana</TM_RS_MaxMP>
+  <TM_RS_MpRegen>Mana Yenilenme Hızı</TM_RS_MpRegen>
+  <TM_RS_MpCost>Mana Bedeli (düşük = daha iyi)</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>Büyü / Sihir Gücü</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>Büyü Bekleme Süresi (düşük = daha iyi)</TM_RS_MagicCD>
+  <TM_RS_MagicXP>Büyü TP Kazanımı</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>Arkana Direnci</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>Maks. Dayanıklılık</TM_RS_MaxSP>
+  <TM_RS_SpRegen>Dayanıklılık Yenilenme Hızı</TM_RS_SpRegen>
+  <TM_RS_SpCost>Dayanıklılık Bedeli (düşük = daha iyi)</TM_RS_SpCost>
+  <TM_RS_MightPwr>Kudret Gücü</TM_RS_MightPwr>
+  <TM_RS_MightCD>Kudret Bekleme Süresi (düşük = daha iyi)</TM_RS_MightCD>
+  <TM_RS_MightXP>Kudret TP Kazanımı</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>Kayıt şişmesi olmadan canlı olarak uygulanır ve istatistik dökümü ipucunda gösterilir. Not: Psişik Duyarlılık da doğal olarak RWoM büyü/kudret gücünü ölçekler.</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>Psişik Duyarlılık</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>Hareket Hızı</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>Yakın Dövüş Hasar Çarpanı</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>Menzilli Bekleme Süresi (düşük = daha iyi)</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>Alınan Hasar (düşük = daha dayanıklı)</TM_RS_IncomingDmg>
+  <TM_RS_Learning>Genel Öğrenme Çarpanı</TM_RS_Learning>
+  <TM_RS_MentalBreak>Akıl Sağlığı Kırılma Eşiği (düşük = daha sakin)</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>Genel Çalışma Hızı</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>Irk + Ksenotip yığınlaması: {0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>RWoM Fraksiyon hazır ayar uyumu: {0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>FantasyCE 5.6.7 uyumu: {0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>Oyuncu yapımı özgün ksenotiplerde ksenotip üzerine yazmayı atla</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>Genel RimWorld piyon istatistik değiştiricilerini uygula</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>İstatistik dökümü ipuçlarında Race Support satırlarını göster</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>Ayrıntılı hata ayıklama günlüğü</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>Belirlenimci Rastgeleleştirici</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>Tohum (Seed)</TM_RS_Seed>
+  <TM_RS_NewSeed>Yeni Tohum</TM_RS_NewSeed>
+  <TM_RS_Variance>Sapma / Varyans</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>Olumsuz cezalara izin ver</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>Sınıf başına ağırlıkları rastgeleleştir</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>Genel piyon istatistiklerini rastgeleleştir</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>Rastgeleleştiriciyi algılanan arketipe göre eğilimlendir</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>TÜM Yüklüleri Rastgeleleştir</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>TÜM Yüklülere Otomatik Ayar</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>{0} ırk/ksenotip rastgeleleştirildi (tohum {1}).</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>{0} ırk/ksenotipe akıllı arketip hazır ayarları uygulandı.</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>Irkları &amp; Ksenoları Yeniden Tara</TM_RS_Rescan>
+  <TM_RS_ResetAll>TÜM Profilleri Sıfırla</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>Piyonlarda görünür Irksal Yatkınlık etkisini göster</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>Her Yeni Oyunda ırksal bonusları otomatik rastgeleleştir</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>Yeni Oyunda elle etkinleştirilmiş şablon profillerini koru</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>Yeni Oyunda taze rastgele tohum yerine aşağıdaki sabit tohumu kullan</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>Kayıt ortasında eklendiyse bir kez at (varsayılan KAPALI — kayıtlı dünyaları asla yeniden atmaz)</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>Bu Kaydı Şimdi At / Yeniden At (mevcut tohum: {0})</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>Yeni koloni ırksal bonusları atıldı (tohum {0}).</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>Koloni Dünya Tohumu: #{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>Sınıf Doğma Yatkınlığı</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>Tercih edilen sınıflar: {0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>Azaltılan/yasaklanan sınıflar: {0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>FantasyCE 5.6.7 etkin ({0}, {1} yatkınlık gözetiliyor)</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>Uyumluluk &amp; Koloni Kuralları</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>Artıları &amp; eksileri istatistik ağırlığına göre dengele (yalnızca rastgeleleştirici)</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>Profilleri dengelemek için yukarıdaki "Olumsuz cezalara izin ver" seçeneğini etkinleştirin.</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>Hedef denge puanı: {0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>İzin verilen sapma (±): {0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>Bütçe: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>Özel Hazır Ayarlar:</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>{0} kayıtlı</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ Kaydet</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>İçe Aktar</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>Tümünü Dışa Aktar</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>Henüz özel hazır ayar yok. Bir ırkı veya ksenotipi özelleştirip genel olarak yeniden kullanmak ya da kod/XML ile paylaşmak için "+ Kaydet" düğmesine tıklayın.</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>Uygula</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>Paylaş</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>Paylaşım kodu (Discord/sohbet) veya XML dosyası dışa aktar.</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>Güncelle</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>Bu hazır ayarın üzerine mevcut profil değerlerini yaz.</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>Bu özel hazır ayarı sil.</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>"{0}" özel hazır ayarı silinsin mi?</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>Özel Hazır Ayar Kaydet</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>Özel Hazır Ayarı Güncelle</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>Hazır ayar adı:</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>Hazır Ayarı Kaydet</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>"{0}" özel hazır ayarı kaydedildi.</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>Hazır Ayarları Dışa Aktar ({0})</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>Discord/Steam yorumları için kısa RWOM-RS1 paylaşım kodunu kopyalayın veya Config/RWoM_RaceSupport_Presets/ klasörüne bir XML dosyası kaydedin.</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>Paylaşım Kodunu Kopyala</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>XML Kopyala</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>{0} hazır ayar için paylaşım kodu kopyalandı.</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>{0} hazır ayar için XML kopyalandı.</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>XML dosya adı:</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>XML Kaydet</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>Hazır ayar dosyası kaydedildi: {0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>Klasörü Aç</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>Özel Hazır Ayarları İçe Aktar</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>Aşağıya bir RWOM-RS1 paylaşım kodu veya ham &lt;RWoMRacePresets&gt; XML yapıştırın ya da Config/RWoM_RaceSupport_Presets/ klasöründen bir .xml dosyası yükleyin.</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>Panodan Yapıştır</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>XML Dosyası Yükle</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>{0} hazır ayar içe aktarılmaya hazır: {1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>İçe aktarma hatası: {0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>İçe Aktar</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>{0} özel hazır ayar içe aktarıldı.</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>{0} içinde .xml dosyası bulunamadı.</TM_RS_CP_NoFiles>
+</LanguageData>

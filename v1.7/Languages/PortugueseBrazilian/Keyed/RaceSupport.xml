@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>Ativar RWoM: Race Support</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} xenotipos • {1} raças • {2} ativos • FantasyCE: {3}</TM_RS_Summary>
+  <TM_RS_FceActive>Conectado (ATIVADO)</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>Detectado (Magia DESATIVADA)</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>Não carregado</TM_RS_FceMissing>
+  <TM_RS_FilterAll>Todos</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>Xeno</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>Raça</TM_RS_FilterRace>
+  <TM_RS_FilterMod>Ativado</TM_RS_FilterMod>
+  <TM_RS_TabOverview>Visão geral</TM_RS_TabOverview>
+  <TM_RS_TabClasses>Classes</TM_RS_TabClasses>
+  <TM_RS_TabStats>Magia/Vigor</TM_RS_TabStats>
+  <TM_RS_TabPawn>Atributos</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>Global</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>Selecione uma raça ou xenotipo à esquerda.</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>Ativar perfil personalizado para esta raça / xenotipo</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>Predefinição atual: {0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>Perfil FantasyCE 5.6.7 ativo — Modo: {0} • {1} afinidades ({2} lendárias) • Compat.: {3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>Predefinição automática</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>Sortear este</TM_RS_RandomizeThis>
+  <TM_RS_Copy>Copiar</TM_RS_Copy>
+  <TM_RS_Paste>Colar</TM_RS_Paste>
+  <TM_RS_ResetProfile>Redefinir perfil</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>Aplicar predefinição de arquétipo:</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>Elfo / Fada / Arcano</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>Anão / Golem</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>Orc / Bruto</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>Vampiro / Morto-vivo</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>Dragão / Réptil</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>Feral / Ágil</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>Androide / Sintético</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>Gosma / Bio / Inseto</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>Anjo / Celestial</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>Demônio / Infernal</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>Equilibrado</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>Chance de surgir mago</TM_RS_MageChance>
+  <TM_RS_FighterChance>Chance de surgir classe de vigor</TM_RS_FighterChance>
+  <TM_RS_SupportChance>Chance de traço de suporte</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>Pesos por classe:</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>Redefinir pesos</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>Modificadores de Magia (bônus e penalidades)</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>Modificadores de Vigor (bônus e penalidades)</TM_RS_MightHeader>
+  <TM_RS_MaxMP>Mana máxima</TM_RS_MaxMP>
+  <TM_RS_MpRegen>Taxa de regeneração de mana</TM_RS_MpRegen>
+  <TM_RS_MpCost>Custo de mana (menor = melhor)</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>Poder de feitiço / magia</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>Recarga de magia (menor = melhor)</TM_RS_MagicCD>
+  <TM_RS_MagicXP>Ganho de XP de magia</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>Resistência arcana</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>Vigor máximo</TM_RS_MaxSP>
+  <TM_RS_SpRegen>Taxa de regeneração de vigor</TM_RS_SpRegen>
+  <TM_RS_SpCost>Custo de vigor (menor = melhor)</TM_RS_SpCost>
+  <TM_RS_MightPwr>Poder de vigor</TM_RS_MightPwr>
+  <TM_RS_MightCD>Recarga de vigor (menor = melhor)</TM_RS_MightCD>
+  <TM_RS_MightXP>Ganho de XP de vigor</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>Aplicado ao vivo sem inchar o salvamento e exibido na dica de detalhamento de atributos. Nota: a Sensibilidade Psíquica também escala naturalmente o poder de magia/vigor do RWoM.</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>Sensibilidade psíquica</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>Velocidade de movimento</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>Fator de dano corpo a corpo</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>Recarga à distância (menor = melhor)</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>Dano recebido (menor = mais resistente)</TM_RS_IncomingDmg>
+  <TM_RS_Learning>Fator de aprendizado global</TM_RS_Learning>
+  <TM_RS_MentalBreak>Limite de colapso mental (menor = mais calmo)</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>Velocidade de trabalho global</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>Acúmulo de Raça + Xenotipo: {0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>Compatibilidade de predefinições de facção RWoM: {0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>Compatibilidade FantasyCE 5.6.7: {0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>Ignorar substituições de xenotipo para xenotipos únicos criados pelo jogador</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>Aplicar modificadores gerais de atributos de peão do RimWorld</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>Mostrar linhas do Race Support nas dicas de detalhamento de atributos</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>Registro detalhado de depuração</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>Randomizador determinístico</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>Semente</TM_RS_Seed>
+  <TM_RS_NewSeed>Nova semente</TM_RS_NewSeed>
+  <TM_RS_Variance>Oscilação / Variância</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>Permitir penalidades negativas</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>Sortear pesos por classe</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>Sortear atributos gerais de peão</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>Orientar randomizador pelo arquétipo detectado</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>Sortear TODOS carregados</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>Predefinir TODOS carregados</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>Sorteados {0} raças/xenotipos (semente {1}).</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>Predefinições inteligentes de arquétipo aplicadas a {0} raças/xenotipos.</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>Reescanear raças e xenotipos</TM_RS_Rescan>
+  <TM_RS_ResetAll>Redefinir TODOS os perfis</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>Mostrar condição visível de Afinidade Racial nos peões</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>Sortear bônus raciais automaticamente em cada Novo Jogo</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>Manter perfis de modelo ativados manualmente em um Novo Jogo</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>Usar a semente fixa abaixo em Novo Jogo em vez de uma nova semente aleatória</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>Sortear uma vez se adicionado no meio do salvamento (padrão DESATIVADO — nunca resorteia mundos salvos)</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>Sortear / Resortear este salvamento agora (semente atual: {0})</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>Novos bônus raciais da colônia sorteados (semente {0}).</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>Semente do mundo da colônia: #{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>Afinidade de geração de classes</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>Classes favorecidas: {0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>Classes reduzidas/banidas: {0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>FantasyCE 5.6.7 ativo ({0}, {1} afinidades respeitadas)</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>Compatibilidade e regras da colônia</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>Equilibrar prós e contras por peso de atributo (apenas randomizador)</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>Ative "Permitir penalidades negativas" acima para equilibrar perfis.</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>Pontuação de equilíbrio alvo: {0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>Variância permitida (±): {0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>Orçamento: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>Predefinições personalizadas:</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>{0} salva(s)</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ Salvar</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>Importar</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>Exportar todas</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>Nenhuma predefinição personalizada ainda. Personalize qualquer raça ou xenotipo e clique em "+ Salvar" para reutilizá-la globalmente ou compartilhar por código/XML.</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>Aplicar</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>Compartilhar</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>Exportar código de compartilhamento (Discord/chat) ou arquivo XML.</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>Atualizar</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>Sobrescrever esta predefinição com os valores atuais do perfil.</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>Excluir esta predefinição personalizada.</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>Excluir a predefinição personalizada "{0}"?</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>Salvar predefinição personalizada</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>Atualizar predefinição personalizada</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>Nome da predefinição:</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>Salvar predefinição</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>Predefinição personalizada "{0}" salva.</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>Exportar predefinições ({0})</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>Copie o código compacto RWOM-RS1 para comentários do Discord/Steam, ou salve um arquivo XML em Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>Copiar código</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>Copiar XML</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>Código de compartilhamento copiado para {0} predefinição(ões).</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>XML copiado para {0} predefinição(ões).</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>Nome do arquivo XML:</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>Salvar XML</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>Arquivo de predefinição salvo: {0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>Abrir pasta</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>Importar predefinições personalizadas</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>Cole abaixo um código RWOM-RS1 ou XML &lt;RWoMRacePresets&gt; bruto, ou carregue um arquivo .xml de Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>Colar da área de transferência</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>Carregar arquivo XML</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>Pronto para importar {0} predefinição(ões): {1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>Erro de importação: {0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>Importar</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>{0} predefinição(ões) personalizada(s) importada(s).</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>Nenhum arquivo .xml encontrado em {0}.</TM_RS_CP_NoFiles>
+</LanguageData>

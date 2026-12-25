@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>启用 RWoM: Race Support</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} 异种 • {1} 种族 • {2} 已启用 • FantasyCE：{3}</TM_RS_Summary>
+  <TM_RS_FceActive>已连接（开启）</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>已检测到（魔法关闭）</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>未加载</TM_RS_FceMissing>
+  <TM_RS_FilterAll>全部</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>异种</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>种族</TM_RS_FilterRace>
+  <TM_RS_FilterMod>已启用</TM_RS_FilterMod>
+  <TM_RS_TabOverview>概览</TM_RS_TabOverview>
+  <TM_RS_TabClasses>职业</TM_RS_TabClasses>
+  <TM_RS_TabStats>魔法/武技</TM_RS_TabStats>
+  <TM_RS_TabPawn>属性</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>全局</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>请在左侧选择一个种族或异种。</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>为此种族 / 异种启用自定义配置</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>当前预设：{0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>FantasyCE 5.6.7 配置已激活 — 模式：{0} • {1} 项亲和（{2} 项传说）• 兼容：{3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>自动预设</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>随机化当前</TM_RS_RandomizeThis>
+  <TM_RS_Copy>复制</TM_RS_Copy>
+  <TM_RS_Paste>粘贴</TM_RS_Paste>
+  <TM_RS_ResetProfile>重置配置</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>应用原型预设：</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>精灵 / 妖精 / 奥术</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>矮人 / 魔像</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>兽人 / 蛮兵</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>吸血鬼 / 亡灵</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>龙族 / 爬行类</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>兽耳 / 敏捷</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>仿生人 / 合成体</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>史莱姆 / 异生物 / 虫族</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>天使 / 天界</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>恶魔 / 炼狱</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>均衡</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>法师生成几率</TM_RS_MageChance>
+  <TM_RS_FighterChance>武者生成几率</TM_RS_FighterChance>
+  <TM_RS_SupportChance>辅助特性几率</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>各职业权重：</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>重置权重</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>魔法修正（加成与惩罚）</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>武技修正（加成与惩罚）</TM_RS_MightHeader>
+  <TM_RS_MaxMP>最大法力</TM_RS_MaxMP>
+  <TM_RS_MpRegen>法力回复速率</TM_RS_MpRegen>
+  <TM_RS_MpCost>法力消耗（越低越好）</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>法术 / 魔法威力</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>魔法冷却（越低越好）</TM_RS_MagicCD>
+  <TM_RS_MagicXP>魔法经验获取</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>奥术抗性</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>最大耐力</TM_RS_MaxSP>
+  <TM_RS_SpRegen>耐力回复速率</TM_RS_SpRegen>
+  <TM_RS_SpCost>耐力消耗（越低越好）</TM_RS_SpCost>
+  <TM_RS_MightPwr>武技威力</TM_RS_MightPwr>
+  <TM_RS_MightCD>武技冷却（越低越好）</TM_RS_MightCD>
+  <TM_RS_MightXP>武技经验获取</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>实时生效且不增加存档体积，并显示在属性明细提示中。注：心灵敏感度也会自然影响 RWoM 法术/武技威力。</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>心灵敏感度</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>移动速度</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>近战伤害系数</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>远程冷却（越低越好）</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>承受伤害（越低越耐打）</TM_RS_IncomingDmg>
+  <TM_RS_Learning>全局学习系数</TM_RS_Learning>
+  <TM_RS_MentalBreak>精神崩溃阈值（越低越冷静）</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>全局工作速度</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>种族 + 异种叠加模式：{0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>RWoM 派系预设兼容：{0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>FantasyCE 5.6.7 兼容：{0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>跳过玩家自创独特异种的异种覆写</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>应用通用 RimWorld 单位属性修正</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>在属性明细提示中显示 Race Support 行</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>详细调试日志</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>确定性随机器</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>种子</TM_RS_Seed>
+  <TM_RS_NewSeed>新种子</TM_RS_NewSeed>
+  <TM_RS_Variance>波动幅度</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>允许负面惩罚</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>随机化各职业权重</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>随机化通用单位属性</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>按检测到的原型偏向随机化</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>随机化全部已加载</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>自动预设全部已加载</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>已随机化 {0} 个种族/异种（种子 {1}）。</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>已为 {0} 个种族/异种应用智能原型预设。</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>重新扫描种族与异种</TM_RS_Rescan>
+  <TM_RS_ResetAll>重置全部配置</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>在单位身上显示可见的种族亲和状态</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>每次新游戏自动随机化种族加成</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>新游戏时保留手动启用的模板配置</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>新游戏时使用下方固定种子而非全新随机种子</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>中途加入存档时仅掷一次（默认关闭——绝不重掷旧存档）</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>立即掷出 / 重掷当前存档（当前种子：{0}）</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>已掷出新的殖民地种族加成（种子 {0}）。</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>殖民地世界种子：#{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>职业生成亲和</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>偏好职业：{0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>降低/禁用职业：{0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>FantasyCE 5.6.7 已启用（{0}，已遵循 {1} 项亲和）</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>兼容性与殖民地规则</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>按属性权重平衡利弊（仅限随机器）</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>请先启用上方的“允许负面惩罚”以平衡配置。</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>目标平衡分：{0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>允许误差（±）：{0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>预算：{0}（+{1} / -{2}）</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>自定义预设：</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>已保存 {0} 个</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ 保存</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>导入</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>全部导出</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>尚无自定义预设。自定义任意种族或异种后点击“+ 保存”，即可全局复用或通过代码/XML 分享。</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>应用</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>分享</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>导出分享代码（Discord/聊天）或 XML 文件。</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>更新</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>用当前配置数值覆盖此预设。</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>删除此自定义预设。</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>确定删除自定义预设“{0}”吗？</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>保存自定义预设</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>更新自定义预设</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>预设名称：</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>保存预设</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>已保存自定义预设“{0}”。</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>导出预设（{0}）</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>复制精简的 RWOM-RS1 分享代码用于 Discord/Steam 评论，或将 XML 文件保存至 Config/RWoM_RaceSupport_Presets/。</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>复制分享代码</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>复制 XML</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>已复制 {0} 个预设的分享代码。</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>已复制 {0} 个预设的 XML。</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>XML 文件名：</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>保存 XML</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>已保存预设文件：{0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>打开文件夹</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>导入自定义预设</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>在下方粘贴 RWOM-RS1 分享代码或原始 &lt;RWoMRacePresets&gt; XML，或从 Config/RWoM_RaceSupport_Presets/ 加载 .xml 文件。</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>粘贴剪贴板</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>加载 XML 文件</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>准备导入 {0} 个预设：{1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>导入错误：{0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>导入</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>已导入 {0} 个自定义预设。</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>在 {0} 中未找到 .xml 文件。</TM_RS_CP_NoFiles>
+</LanguageData>

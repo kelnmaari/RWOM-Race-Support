@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>Увімкнути RWoM: Race Support</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} ксенотипів • {1} рас • {2} активних • FantasyCE: {3}</TM_RS_Summary>
+  <TM_RS_FceActive>Підключено (УВІМК)</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>Виявлено (магія ВИМК)</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>Не завантажено</TM_RS_FceMissing>
+  <TM_RS_FilterAll>Усі</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>Ксено</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>Раса</TM_RS_FilterRace>
+  <TM_RS_FilterMod>Увімк</TM_RS_FilterMod>
+  <TM_RS_TabOverview>Огляд</TM_RS_TabOverview>
+  <TM_RS_TabClasses>Класи</TM_RS_TabClasses>
+  <TM_RS_TabStats>Магія/Сила</TM_RS_TabStats>
+  <TM_RS_TabPawn>Показники</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>Загальні</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>Оберіть расу або ксенотип ліворуч.</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>Увімкнути власний профіль для цієї раси / ксенотипу</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>Поточний пресет: {0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>Профіль FantasyCE 5.6.7 активний — Режим: {0} • {1} спорідненостей ({2} легендарних) • Сумісн.: {3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>Автопресет</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>Випадково</TM_RS_RandomizeThis>
+  <TM_RS_Copy>Копіювати</TM_RS_Copy>
+  <TM_RS_Paste>Вставити</TM_RS_Paste>
+  <TM_RS_ResetProfile>Скинути профіль</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>Застосувати пресет архетипу:</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>Ельф / Фей / Аркан</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>Дварф / Голем</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>Орк / Здоровань</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>Вампір / Нежить</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>Дракон / Рептилія</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>Звіролюд / Спритний</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>Андроїд / Синт</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>Слиз / Біо / Комаха</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>Ангел / Небесний</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>Демон / Пекельний</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>Збалансований</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>Шанс появи мага</TM_RS_MageChance>
+  <TM_RS_FighterChance>Шанс появи бійця</TM_RS_FighterChance>
+  <TM_RS_SupportChance>Шанс допоміжної риси</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>Ваги за класами:</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>Скинути ваги</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>Модифікатори магії (бонуси &amp; штрафи)</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>Модифікатори сили (бонуси &amp; штрафи)</TM_RS_MightHeader>
+  <TM_RS_MaxMP>Макс. мана</TM_RS_MaxMP>
+  <TM_RS_MpRegen>Швидкість реген. мани</TM_RS_MpRegen>
+  <TM_RS_MpCost>Витрата мани (менше = краще)</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>Сила заклинань / магії</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>Перезарядка магії (менше = краще)</TM_RS_MagicCD>
+  <TM_RS_MagicXP>Отримання досвіду магії</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>Арканна стійкість</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>Макс. витривалість</TM_RS_MaxSP>
+  <TM_RS_SpRegen>Швидкість реген. витривалості</TM_RS_SpRegen>
+  <TM_RS_SpCost>Витрата витривалості (менше = краще)</TM_RS_SpCost>
+  <TM_RS_MightPwr>Міць сили</TM_RS_MightPwr>
+  <TM_RS_MightCD>Перезарядка сили (менше = краще)</TM_RS_MightCD>
+  <TM_RS_MightXP>Отримання досвіду сили</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>Застосовується наживо без роздування збережень і показується у підказці характеристик. Примітка: псі-чутливість також природно масштабує міць магії/сили RWoM.</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>Псі-чутливість</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>Швидкість руху</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>Множник шкоди в ближньому бою</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>Перезарядка дальнього бою (менше = краще)</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>Отримувана шкода (менше = міцніше)</TM_RS_IncomingDmg>
+  <TM_RS_Learning>Глобальний множник навчання</TM_RS_Learning>
+  <TM_RS_MentalBreak>Поріг нервового зриву (менше = спокійніше)</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>Глобальна швидкість роботи</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>Поєднання раси + ксенотипу: {0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>Сумісність пресетів фракцій RWoM: {0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>Сумісність із FantasyCE 5.6.7: {0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>Пропускати перевизначення ксенотипів для унікальних ксенотипів гравця</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>Застосовувати загальні модифікатори характеристик RimWorld</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>Показувати рядки Race Support у підказках характеристик</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>Детальне налагоджувальне журналювання</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>Детермінований рандомайзер</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>Зерно</TM_RS_Seed>
+  <TM_RS_NewSeed>Нове зерно</TM_RS_NewSeed>
+  <TM_RS_Variance>Розкид / відхилення</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>Дозволити негативні штрафи</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>Рандомізувати ваги класів</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>Рандомізувати загальні характеристики пішаків</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>Схиляти рандомайзер до визначеного архетипу</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>Рандомізувати УСІ завантажені</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>Автопресет для УСІХ завантажених</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>Рандомізовано {0} рас/ксенотипів (зерно {1}).</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>Застосовано розумні пресети архетипів до {0} рас/ксенотипів.</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>Пересканувати раси &amp; ксено</TM_RS_Rescan>
+  <TM_RS_ResetAll>Скинути УСІ профілі</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>Показувати видимий стан расової спорідненості на пішаках</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>Автоматично рандомізувати расові бонуси на початку нової гри</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>Зберігати вручну ввімкнені шаблонні профілі у новій грі</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>Використовувати фіксоване зерно нижче для нової гри замість випадкового</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>Згенерувати один раз при додаванні посеред збереження (типово ВИМК — ніколи не перегенеровує збережені світи)</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>Згенерувати / перегенерувати це збереження зараз (поточне зерно: {0})</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>Згенеровано нові расові бонуси колонії (зерно {0}).</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>Зерно світу колонії: #{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>Спорідненість появи класів</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>Бажані класи: {0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>Зменшені/заборонені класи: {0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>FantasyCE 5.6.7 активний ({0}, враховано спорідненостей: {1})</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>Сумісність &amp; правила колонії</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>Балансувати плюси й мінуси за вагою характеристик (лише рандомайзер)</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>Увімкніть «Дозволити негативні штрафи» вище для балансування профілів.</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>Цільовий бал балансу: {0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>Допустиме відхилення (±): {0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>Бюджет: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>Власні пресети:</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>збережено: {0}</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ Зберегти</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>Імпорт</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>Експортувати все</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>Власних пресетів ще немає. Налаштуйте будь-яку расу чи ксенотип і натисніть «+ Зберегти», щоб використовувати його глобально або поділитися кодом/XML.</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>Застосувати</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>Поділитися</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>Експортувати код для обміну (Discord/чат) або XML-файл.</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>Оновити</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>Перезаписати цей пресет поточними значеннями профілю.</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>Видалити цей власний пресет.</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>Видалити власний пресет «{0}»?</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>Зберегти власний пресет</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>Оновити власний пресет</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>Назва пресету:</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>Зберегти пресет</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>Збережено власний пресет «{0}».</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>Експорт пресетів ({0})</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>Скопіюйте компактний код RWOM-RS1 для Discord/коментарів Steam або збережіть XML-файл у Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>Копіювати код</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>Копіювати XML</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>Скопійовано код для {0} пресетів.</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>Скопійовано XML для {0} пресетів.</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>Ім’я XML-файлу:</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>Зберегти XML</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>Збережено файл пресету: {0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>Відкрити теку</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>Імпорт власних пресетів</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>Вставте код RWOM-RS1 або сирий &lt;RWoMRacePresets&gt; XML нижче, або завантажте файл .xml із Config/RWoM_RaceSupport_Presets/.</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>Вставити з буфера</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>Завантажити XML</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>Готово до імпорту {0} пресетів: {1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>Помилка імпорту: {0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>Імпортувати</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>Імпортовано {0} власних пресетів.</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>У {0} не знайдено файлів .xml.</TM_RS_CP_NoFiles>
+</LanguageData>

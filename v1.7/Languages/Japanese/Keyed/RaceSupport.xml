@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_RS_MasterEnable>RWoM: Race Supportを有効化</TM_RS_MasterEnable>
+  <TM_RS_Summary>{0} ゼノタイプ • {1} 種族 • {2} 有効 • FantasyCE: {3}</TM_RS_Summary>
+  <TM_RS_FceActive>接続済み（ON）</TM_RS_FceActive>
+  <TM_RS_FceDetectedOff>検出済み（Magic OFF）</TM_RS_FceDetectedOff>
+  <TM_RS_FceMissing>未導入</TM_RS_FceMissing>
+  <TM_RS_FilterAll>すべて</TM_RS_FilterAll>
+  <TM_RS_FilterXeno>ゼノ</TM_RS_FilterXeno>
+  <TM_RS_FilterRace>種族</TM_RS_FilterRace>
+  <TM_RS_FilterMod>ON</TM_RS_FilterMod>
+  <TM_RS_TabOverview>概要</TM_RS_TabOverview>
+  <TM_RS_TabClasses>クラス</TM_RS_TabClasses>
+  <TM_RS_TabStats>魔法/武技</TM_RS_TabStats>
+  <TM_RS_TabPawn>能力値</TM_RS_TabPawn>
+  <TM_RS_TabGlobal>全体</TM_RS_TabGlobal>
+  <TM_RS_NoSelection>左の一覧から種族またはゼノタイプを選択してください。</TM_RS_NoSelection>
+  <TM_RS_EnableProfile>この種族 / ゼノタイプのカスタムプロファイルを有効化</TM_RS_EnableProfile>
+  <TM_RS_CurrentPreset>現在のプリセット: {0}</TM_RS_CurrentPreset>
+  <TM_RS_FceProfileCard>FantasyCE 5.6.7プロファイル有効 — モード: {0} • 適性 {1} 件（レジェンダリー {2}） • 互換: {3}</TM_RS_FceProfileCard>
+  <TM_RS_AutoPreset>自動プリセット</TM_RS_AutoPreset>
+  <TM_RS_RandomizeThis>これをランダム化</TM_RS_RandomizeThis>
+  <TM_RS_Copy>コピー</TM_RS_Copy>
+  <TM_RS_Paste>貼り付け</TM_RS_Paste>
+  <TM_RS_ResetProfile>プロファイルをリセット</TM_RS_ResetProfile>
+  <TM_RS_PresetGridTitle>アーキタイププリセットを適用:</TM_RS_PresetGridTitle>
+  <TM_RS_Archetype_ArcaneElfFey>エルフ / 妖精 / 秘術</TM_RS_Archetype_ArcaneElfFey>
+  <TM_RS_Archetype_SturdyDwarfGolem>ドワーフ / ゴーレム</TM_RS_Archetype_SturdyDwarfGolem>
+  <TM_RS_Archetype_BrutalOrcWarrior>オーク / 剛力</TM_RS_Archetype_BrutalOrcWarrior>
+  <TM_RS_Archetype_DarkVampireUndead>吸血鬼 / アンデッド</TM_RS_Archetype_DarkVampireUndead>
+  <TM_RS_Archetype_DraconicReptilian>竜 / 爬虫類</TM_RS_Archetype_DraconicReptilian>
+  <TM_RS_Archetype_NimbleBeastkin>獣人 / 俊敏</TM_RS_Archetype_NimbleBeastkin>
+  <TM_RS_Archetype_SyntheticConstruct>アンドロイド / 機械</TM_RS_Archetype_SyntheticConstruct>
+  <TM_RS_Archetype_ExoticBioInsectSlime>スライム / 生体 / 蟲</TM_RS_Archetype_ExoticBioInsectSlime>
+  <TM_RS_Archetype_CelestialAngelic>天使 / 天界</TM_RS_Archetype_CelestialAngelic>
+  <TM_RS_Archetype_InfernalDemonic>悪魔 / 煉獄</TM_RS_Archetype_InfernalDemonic>
+  <TM_RS_Archetype_BalancedNomad>バランス型</TM_RS_Archetype_BalancedNomad>
+  <TM_RS_MageChance>魔術師の出現率</TM_RS_MageChance>
+  <TM_RS_FighterChance>武技職の出現率</TM_RS_FighterChance>
+  <TM_RS_SupportChance>支援素質の出現率</TM_RS_SupportChance>
+  <TM_RS_ClassWeights>クラス別の出現重み:</TM_RS_ClassWeights>
+  <TM_RS_ResetWeights>重みをリセット</TM_RS_ResetWeights>
+  <TM_RS_MagicHeader>魔法補正（ボーナス &amp; ペナルティ）</TM_RS_MagicHeader>
+  <TM_RS_MightHeader>武技補正（ボーナス &amp; ペナルティ）</TM_RS_MightHeader>
+  <TM_RS_MaxMP>最大マナ</TM_RS_MaxMP>
+  <TM_RS_MpRegen>マナ回復速度</TM_RS_MpRegen>
+  <TM_RS_MpCost>マナ消費（低いほど有利）</TM_RS_MpCost>
+  <TM_RS_ArcaneDmg>呪文 / 魔法威力</TM_RS_ArcaneDmg>
+  <TM_RS_MagicCD>魔法クールダウン（低いほど有利）</TM_RS_MagicCD>
+  <TM_RS_MagicXP>魔法経験値獲得</TM_RS_MagicXP>
+  <TM_RS_ArcaneRes>秘術耐性</TM_RS_ArcaneRes>
+  <TM_RS_MaxSP>最大スタミナ</TM_RS_MaxSP>
+  <TM_RS_SpRegen>スタミナ回復速度</TM_RS_SpRegen>
+  <TM_RS_SpCost>スタミナ消費（低いほど有利）</TM_RS_SpCost>
+  <TM_RS_MightPwr>武技威力</TM_RS_MightPwr>
+  <TM_RS_MightCD>武技クールダウン（低いほど有利）</TM_RS_MightCD>
+  <TM_RS_MightXP>武技経験値獲得</TM_RS_MightXP>
+  <TM_RS_PawnStatsInfo>セーブデータを肥大化させず即時適用され、能力値内訳ツールチップに表示されます。注：サイキック感応度もRWoMの魔法・武技の威力に自然に反映されます。</TM_RS_PawnStatsInfo>
+  <TM_RS_PsychicSens>サイキック感応度</TM_RS_PsychicSens>
+  <TM_RS_MoveSpeed>移動速度</TM_RS_MoveSpeed>
+  <TM_RS_MeleeDmg>近接ダメージ倍率</TM_RS_MeleeDmg>
+  <TM_RS_RangedCD>遠隔クールダウン（低いほど有利）</TM_RS_RangedCD>
+  <TM_RS_IncomingDmg>被ダメージ（低いほど頑丈）</TM_RS_IncomingDmg>
+  <TM_RS_Learning>グローバル学習倍率</TM_RS_Learning>
+  <TM_RS_MentalBreak>精神崩壊しきい値（低いほど安定）</TM_RS_MentalBreak>
+  <TM_RS_WorkSpeed>グローバル作業速度</TM_RS_WorkSpeed>
+  <TM_RS_StackMode>種族＋ゼノタイプの重複方式: {0}</TM_RS_StackMode>
+  <TM_RS_FactionCompat>RWoM派閥プリセット互換: {0}</TM_RS_FactionCompat>
+  <TM_RS_FceCompat>FantasyCE 5.6.7互換: {0}</TM_RS_FceCompat>
+  <TM_RS_SkipCustomXeno>プレイヤー作成の固有ゼノタイプへの上書きをスキップ</TM_RS_SkipCustomXeno>
+  <TM_RS_EnablePawnStats>RimWorldの基本ポーン能力値補正を適用</TM_RS_EnablePawnStats>
+  <TM_RS_EnableTooltips>能力値内訳ツールチップにRace Supportの行を表示</TM_RS_EnableTooltips>
+  <TM_RS_DebugLog>詳細なデバッグログを出力</TM_RS_DebugLog>
+  <TM_RS_RandomizerHeader>決定的ランダマイザー</TM_RS_RandomizerHeader>
+  <TM_RS_Seed>シード値</TM_RS_Seed>
+  <TM_RS_NewSeed>新シード</TM_RS_NewSeed>
+  <TM_RS_Variance>振れ幅 / ばらつき</TM_RS_Variance>
+  <TM_RS_IncludeNegatives>マイナス補正（弱点）を許可</TM_RS_IncludeNegatives>
+  <TM_RS_IncludeWeights>クラス別出現重みもランダム化</TM_RS_IncludeWeights>
+  <TM_RS_IncludePawnStats>基本ポーン能力値もランダム化</TM_RS_IncludePawnStats>
+  <TM_RS_BiasByArchetype>検出されたアーキタイプに応じて偏らせる</TM_RS_BiasByArchetype>
+  <TM_RS_RandomizeAll>全ロード済み種族をランダム化</TM_RS_RandomizeAll>
+  <TM_RS_PresetAll>全ロード済み種族に自動プリセット</TM_RS_PresetAll>
+  <TM_RS_RandomizeAllDone>{0} 件の種族/ゼノタイプをランダム化しました（シード {1}）。</TM_RS_RandomizeAllDone>
+  <TM_RS_PresetAllDone>{0} 件の種族/ゼノタイプにスマートアーキタイププリセットを適用しました。</TM_RS_PresetAllDone>
+  <TM_RS_Rescan>種族とゼノを再スキャン</TM_RS_Rescan>
+  <TM_RS_ResetAll>全プロファイルをリセット</TM_RS_ResetAll>
+  <TM_RS_ShowHediff>ポーンに「種族適性」のHediffを表示</TM_RS_ShowHediff>
+  <TM_RS_RandomOnNewGame>ニューゲーム開始時に種族ボーナスを自動ランダム化</TM_RS_RandomOnNewGame>
+  <TM_RS_ManualOverrideNew>ニューゲーム時も手動で有効化したテンプレートプロファイルを維持</TM_RS_ManualOverrideNew>
+  <TM_RS_UseFixedSeed>ニューゲーム時に新しいランダムシードではなく下の固定シードを使用</TM_RS_UseFixedSeed>
+  <TM_RS_RollMidSave>途中導入時に1度だけロール（初期値OFF — 保存済みワールドは再ロールしない）</TM_RS_RollMidSave>
+  <TM_RS_RollWorldNow>このセーブを今すぐロール / 再ロール（現在のシード: {0}）</TM_RS_RollWorldNow>
+  <TM_RS_RollWorldDone>新しいコロニーの種族ボーナスをロールしました（シード {0}）。</TM_RS_RollWorldDone>
+  <TM_RS_HediffWorldSeed>コロニーワールドシード: #{0}</TM_RS_HediffWorldSeed>
+  <TM_RS_HediffSecSpawn>クラス出現適性</TM_RS_HediffSecSpawn>
+  <TM_RS_HediffFavored>得意クラス: {0}</TM_RS_HediffFavored>
+  <TM_RS_HediffPenalized>低下/禁止クラス: {0}</TM_RS_HediffPenalized>
+  <TM_RS_HediffFceNote>FantasyCE 5.6.7有効（{0}、適性 {1} 件を尊重）</TM_RS_HediffFceNote>
+  <TM_RS_CompatHeader>互換性とコロニールール</TM_RS_CompatHeader>
+  <TM_RS_BalanceBudget>能力値の重みで長所と短所を均衡化（ランダマイザー専用）</TM_RS_BalanceBudget>
+  <TM_RS_BalanceNeedsNegatives>プロファイルを均衡化するには上の「マイナス補正（弱点）を許可」を有効にしてください。</TM_RS_BalanceNeedsNegatives>
+  <TM_RS_TargetScore>目標バランススコア: {0}</TM_RS_TargetScore>
+  <TM_RS_BudgetTolerance>許容誤差（±）: {0}</TM_RS_BudgetTolerance>
+  <TM_RS_BudgetSummary>収支: {0}  (+{1} / -{2})</TM_RS_BudgetSummary>
+  <TM_RS_CP_CardTitle>カスタムプリセット:</TM_RS_CP_CardTitle>
+  <TM_RS_CP_CountBadge>{0} 件保存済み</TM_RS_CP_CountBadge>
+  <TM_RS_CP_SaveCurrent>+ 保存</TM_RS_CP_SaveCurrent>
+  <TM_RS_CP_ImportShort>読込</TM_RS_CP_ImportShort>
+  <TM_RS_CP_ExportAll>全出力</TM_RS_CP_ExportAll>
+  <TM_RS_CP_EmptyHint>カスタムプリセットはまだありません。任意の種族やゼノタイプを調整し、「+ 保存」を押すと全体で再利用したりコード/XMLで共有できます。</TM_RS_CP_EmptyHint>
+  <TM_RS_CP_Apply>適用</TM_RS_CP_Apply>
+  <TM_RS_CP_Share>共有</TM_RS_CP_Share>
+  <TM_RS_CP_ShareTip>共有コード（Discord/チャット用）またはXMLファイルを出力します。</TM_RS_CP_ShareTip>
+  <TM_RS_CP_UpdateShort>更新</TM_RS_CP_UpdateShort>
+  <TM_RS_CP_UpdateTip>現在のプロファイル値でこのプリセットを上書きします。</TM_RS_CP_UpdateTip>
+  <TM_RS_CP_DeleteTip>このカスタムプリセットを削除します。</TM_RS_CP_DeleteTip>
+  <TM_RS_CP_DeleteConfirm>カスタムプリセット「{0}」を削除しますか？</TM_RS_CP_DeleteConfirm>
+  <TM_RS_CP_SaveTitle>カスタムプリセットを保存</TM_RS_CP_SaveTitle>
+  <TM_RS_CP_UpdateTitle>カスタムプリセットを更新</TM_RS_CP_UpdateTitle>
+  <TM_RS_CP_NameLabel>プリセット名:</TM_RS_CP_NameLabel>
+  <TM_RS_CP_SaveBtn>プリセットを保存</TM_RS_CP_SaveBtn>
+  <TM_RS_CP_SavedMsg>カスタムプリセット「{0}」を保存しました。</TM_RS_CP_SavedMsg>
+  <TM_RS_CP_ExportTitle>プリセットをエクスポート（{0}）</TM_RS_CP_ExportTitle>
+  <TM_RS_CP_ExportHint>DiscordやSteamコメント用に短縮共有コード RWOM-RS1 をコピーするか、Config/RWoM_RaceSupport_Presets/ にXMLファイルとして保存してください。</TM_RS_CP_ExportHint>
+  <TM_RS_CP_CopyCode>共有コードをコピー</TM_RS_CP_CopyCode>
+  <TM_RS_CP_CopyXml>XMLをコピー</TM_RS_CP_CopyXml>
+  <TM_RS_CP_CodeCopied>{0} 件のプリセットの共有コードをコピーしました。</TM_RS_CP_CodeCopied>
+  <TM_RS_CP_XmlCopied>{0} 件のプリセットのXMLをコピーしました。</TM_RS_CP_XmlCopied>
+  <TM_RS_CP_FileNameLabel>XMLファイル名:</TM_RS_CP_FileNameLabel>
+  <TM_RS_CP_SaveFile>XMLを保存</TM_RS_CP_SaveFile>
+  <TM_RS_CP_FileSaved>プリセットファイルを保存しました: {0}</TM_RS_CP_FileSaved>
+  <TM_RS_CP_OpenFolder>フォルダを開く</TM_RS_CP_OpenFolder>
+  <TM_RS_CP_ImportTitle>カスタムプリセットをインポート</TM_RS_CP_ImportTitle>
+  <TM_RS_CP_ImportHint>下に RWOM-RS1 共有コードまたは生の &lt;RWoMRacePresets&gt; XML を貼り付けるか、Config/RWoM_RaceSupport_Presets/ から .xml ファイルを読み込んでください。</TM_RS_CP_ImportHint>
+  <TM_RS_CP_PasteClipboard>クリップボードから貼付</TM_RS_CP_PasteClipboard>
+  <TM_RS_CP_LoadFile>XMLファイルを読込</TM_RS_CP_LoadFile>
+  <TM_RS_CP_ReadyPreview>{0} 件のプリセットを読み込み可能: {1}</TM_RS_CP_ReadyPreview>
+  <TM_RS_CP_ImportError>インポートエラー: {0}</TM_RS_CP_ImportError>
+  <TM_RS_CP_ImportBtn>インポート</TM_RS_CP_ImportBtn>
+  <TM_RS_CP_ImportedMsg>{0} 件のカスタムプリセットをインポートしました。</TM_RS_CP_ImportedMsg>
+  <TM_RS_CP_NoFiles>{0} に .xml ファイルが見つかりません。</TM_RS_CP_NoFiles>
+</LanguageData>
