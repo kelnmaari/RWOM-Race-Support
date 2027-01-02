@@ -4,6 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using RimWorld;
 using TorannMagic.ModOptions;
+using UnityEngine;
 using Verse;
 
 namespace TorannMagic.RaceSupport
@@ -104,7 +105,8 @@ namespace TorannMagic.RaceSupport
                     harmony.Patch(
                         resolveMight,
                         prefix: new HarmonyMethod(typeof(RaceSupportPatches), nameof(ResolveMight_Prefix)),
-                        postfix: new HarmonyMethod(typeof(RaceSupportPatches), nameof(ResolveMight_Postfix)));
+                        postfix: new HarmonyMethod(typeof(RaceSupportPatches), nameof(ResolveMight_Postfix)),
+                        finalizer: new HarmonyMethod(typeof(RaceSupportPatches), nameof(ResolveMight_Finalizer)));
                 }
                 else
                 {
@@ -252,14 +254,51 @@ namespace TorannMagic.RaceSupport
             RaceSupportEngine.ApplyMagicState(__instance);
         }
 
-        private static void ResolveMight_Prefix(CompAbilityUserMight __instance)
+        private struct SavedMightStaminaState
         {
-            RaceSupportEngine.UndoMightState(__instance);
+            public bool Active;
+            public float SavedCurLevel;
         }
 
-        private static void ResolveMight_Postfix(CompAbilityUserMight __instance)
+        private static void ResolveMight_Prefix(CompAbilityUserMight __instance, bool __0, out SavedMightStaminaState __state)
         {
-            RaceSupportEngine.ApplyMightState(__instance);
+            __state = default;
+            RaceSupportEngine.UndoMightState(__instance, out float removedMaxSP);
+            // CompAbilityUserMight.ResolveSustainedSkills clamps Stamina.CurLevel to the temporarily
+            // un-boosted maxSP when physicalBody is true. Preserve CurLevel across Undo/Apply so
+            // positive racial Max Stamina modifiers don't bounce stamina back down every refresh.
+            if (__0 && removedMaxSP > 1.0001f && __instance?.Stamina != null)
+            {
+                __state = new SavedMightStaminaState
+                {
+                    Active = true,
+                    SavedCurLevel = __instance.Stamina.CurLevel
+                };
+            }
+        }
+
+        private static void ResolveMight_Postfix(CompAbilityUserMight __instance, SavedMightStaminaState __state)
+        {
+            RestoreMightAfterResolve(__instance, __state);
+        }
+
+        private static Exception ResolveMight_Finalizer(Exception __exception, CompAbilityUserMight __instance, SavedMightStaminaState __state)
+        {
+            if (__exception != null)
+                RestoreMightAfterResolve(__instance, __state);
+            return __exception;
+        }
+
+        private static void RestoreMightAfterResolve(CompAbilityUserMight comp, SavedMightStaminaState state)
+        {
+            RaceSupportEngine.ApplyMightState(comp);
+            if (state.Active && comp?.Stamina != null)
+            {
+                float ceiling = Mathf.Max(0f, comp.Stamina.MaxLevel);
+                float target = Mathf.Clamp(state.SavedCurLevel, 0f, ceiling);
+                if (!Mathf.Approximately(comp.Stamina.CurLevel, target))
+                    comp.Stamina.CurLevel = target;
+            }
         }
 
         private static void StatValue_Postfix(StatDef ___stat, StatRequest req, ref float __result)

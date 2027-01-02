@@ -381,11 +381,15 @@ namespace TorannMagic.RaceSupport
                 comp.arcaneDmg = Mathf.Clamp(comp.arcaneDmg * mods.arcaneDmg, 0.1f, 10f);
         }
 
-        public static void UndoMightState(CompAbilityUserMight comp)
+        public static void UndoMightState(CompAbilityUserMight comp) => UndoMightState(comp, out _);
+
+        public static void UndoMightState(CompAbilityUserMight comp, out float removedMaxSP)
         {
+            removedMaxSP = 1f;
             if (comp == null || !appliedMight.TryGetValue(comp, out var st)) return;
             if (!RaceProfile.IsNeutral(st.MaxSP) && st.MaxSP > 0.0001f)
             {
+                removedMaxSP = st.MaxSP;
                 comp.maxSP /= st.MaxSP;
                 if (LastBaseMaxSPField?.GetValue(comp) is float lb && lb >= 0f)
                     LastBaseMaxSPField.SetValue(comp, lb / st.MaxSP);
